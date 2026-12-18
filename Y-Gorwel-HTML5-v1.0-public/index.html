@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Y Gorwel — bwletin wythnosol amlieithog. Llawer o leisiau, un byd.">
+  
   <meta name="theme-color" content="#2b4259">
   <title>Y Gorwel | The Horizon</title>
   <link rel="stylesheet" href="style.css">
@@ -15,7 +16,7 @@
   <div class="page">
     <header class="masthead">
       <div class="brand">
-        <h1>Y Gorwel</h1>
+        <h1 class="wordmark" aria-label="Y Gorwel"><span class="wordmark-y">y</span> <span>Gorwel</span></h1>
         <p class="strap"><span lang="cy">Llawer o leisiau, un byd</span><span lang="en">Many voices, one world</span></p>
       </div>
       <div class="edition-controls">
@@ -27,16 +28,17 @@
       </div>
     </header>
     <div class="edition-bar">
-      <p class="edition-label" id="edition-label">Braslun preifat · Rhifyn enghreifftiol</p>
+      <p class="edition-label" id="edition-label">Rhifyn · 19 Rhagfyr 2026</p>
       <nav aria-label="Dewisiadau darllen / Reading options">
         
+        <button type="button" class="utility" id="print-pdf" data-t="printPdf">Argraffu / PDF</button>
         <button type="button" class="utility" id="type-toggle" aria-pressed="false" data-t="larger">Testun mwy</button>
       </nav>
     </div>
     <main id="main" class="newspaper" tabindex="-1">
       <section class="news" aria-labelledby="news-heading">
         <h2 class="section-title" id="news-heading" data-t="week">Yr wythnos hon</h2>
-        <p class="section-intro" id="intro" data-t="intro">Pum stori i’w dewis o’r ffrydiau cymeradwy.</p>
+        <p class="section-intro" id="intro" data-t="intro">Pum stori a’u ffynonellau gwreiddiol.</p>
         <div id="stories"></div>
       </section>
       <aside class="culture" aria-label="Atodiad diwylliannol / Cultural supplement">
@@ -50,6 +52,11 @@
           <p class="section-intro" data-t="poetryIntro">Dewisiadau’r golygydd</p>
           <div id="poems"></div>
         </section>
+        <section aria-labelledby="science-heading" class="science">
+          <h2 class="section-title" id="science-heading" data-t="science">Gwyddoniaeth Gadarnhaol</h2>
+          <p class="section-intro" data-t="scienceIntro">Darganfyddiadau ac ymchwil newydd</p>
+          <div id="science"></div>
+        </section>
       </aside>
     </main>
     <footer>
@@ -59,9 +66,9 @@
       </div>
       <details id="about"><summary data-t="aboutTitle">Amdanom ni</summary><p data-t="aboutText"></p></details>
       <details id="source-list"><summary data-t="sourceTitle">Ffynonellau</summary><p data-t="sourceNote"></p><ul id="other-sources" class="other-sources"></ul></details>
-      <p class="footer-note" data-t="footerNote">Braslun preifat · Dim rhifyn wedi’i gymeradwyo</p>
+      <p class="footer-note" data-t="footerNote">Crynodebau â chymorth AI · Dewis a chymeradwyaeth y prif olygydd.</p>
     </footer>
   </div>
-  <noscript><p lang="cy">Mae angen JavaScript i ddangos cynnwys y braslun. / <span lang="en">JavaScript is required to display the draft edition.</span></p></noscript>
+  <noscript><p lang="cy">Mae angen JavaScript i ddangos cynnwys y braslun. / <span lang="en">JavaScript is required to display the edition.</span></p></noscript>
 </body>
 </html>
