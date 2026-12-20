@@ -163,3 +163,5 @@ details p{max-width:80ch;margin:.7rem 0}
 
 .christmas-greeting{margin:0;font-size:.95rem;font-weight:700;color:#9b252b;white-space:nowrap}
 @media(max-width:650px){.edition-controls{flex-wrap:wrap}.christmas-greeting{width:100%}}
+.article-prose .subheading{font:700 .92rem/1.35 system-ui,sans-serif;color:var(--blue);margin:.85rem 0 .15rem}
+.article-prose .subheading + p{margin-top:.15rem}
