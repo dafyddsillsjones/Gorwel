@@ -1,4 +1,4 @@
-"""Select a small number of original headline links, without AI or full articles."""
+"""Select original headline links and licensed publisher excerpts, without AI."""
 import concurrent.futures as cf
 import datetime as dt
 import email.utils
@@ -47,6 +47,22 @@ def child(e, *names):
             return strip(''.join(c.itertext()))
     return ''
 
+def source_excerpt(el, license_name):
+    # IPS grants headline reuse, not automatic excerpt republication.
+    if license_name == 'RSS': return ''
+    value=child(el,'description','summary')
+    value=re.split(r'\s+(?:\[?…\]?|\[?\.\.\.\]?|The post |Read more|Continue reading)',value,maxsplit=1)[0].strip()
+    if len(value.split())<12:return ''
+    # Retain the original wording; never generate a claim or imply a paraphrase.
+    if len(value.split())<=55:return value
+    sentences=re.split(r'(?<=[.!?])\s+(?=[A-Z“"])',value)
+    chosen=[]
+    for sentence in sentences:
+        if len((' '.join(chosen+[sentence])).split())>55:break
+        chosen.append(sentence)
+        if len(chosen)>=2:break
+    return ' '.join(chosen) if chosen and len(' '.join(chosen).split())>=12 else ''
+
 def fetch(source):
     name, url, policy, license_name = source
     try:
@@ -77,7 +93,8 @@ def fetch(source):
             if len(words)<3: continue
             topic=max(range(len(TOPICS)),key=lambda n:len(words&set(TOPICS[n][2].split())))
             if not words&set(TOPICS[topic][2].split()): topic=-1
-            entries.append(dict(title=title,url=link,publisher=name,author=author,license=license_name,policy=policy,date=timestamp.isoformat(),lang='en',_words=words,_topic=topic))
+            excerpt=source_excerpt(el,license_name)
+            entries.append(dict(_excerpt=excerpt,title=title,url=link,publisher=name,author=author,license=license_name,policy=policy,date=timestamp.isoformat(),lang='en',_words=words,_topic=topic))
         print(f'{name}: {len(entries)} recent usable links',flush=True)
         return name, entries, None
     except Exception as exc:
@@ -102,10 +119,11 @@ def select(entries):
     selected=[]; used=set(); pubs=set(); topics=set()
     while len(selected)<4:
         candidates=[e for e in entries if e['url'] not in used]
-        if not candidates:break
+        leads=[e for e in candidates if e['_excerpt']]
+        if not leads:break
         def rank(e):
             return score(e)+(10 if e['publisher'] not in pubs else 0)+(5 if e['_topic'] not in topics and e['_topic']!=-1 else 0)
-        lead=max(candidates,key=rank)
+        lead=max(leads,key=rank)
         alternatives=sorted([x for x in candidates if related(lead,x)],key=score,reverse=True)
         links=[lead]; sources={lead['publisher']}
         for x in alternatives:
@@ -113,7 +131,7 @@ def select(entries):
             if x['publisher'] not in sources:links.append(x);sources.add(x['publisher'])
         used.update(x['url'] for x in links);pubs.update(sources);topics.add(lead['_topic'])
         cy,en,_=TOPICS[lead['_topic']] if lead['_topic']!=-1 else ('Newyddion y byd','World news','')
-        selected.append({'category':{'cy':cy,'en':en},'title':lead['title'],'lang':lead['lang'],'links':[public(x) for x in links]})
+        selected.append({'category':{'cy':cy,'en':en},'title':lead['title'],'lang':lead['lang'],'note':lead['_excerpt'],'notePublisher':lead['publisher'],'links':[public(x) for x in links]})
     return selected
 
 def main():
@@ -123,7 +141,7 @@ def main():
     ok=sum(bool(es) for _,es,_ in results)
     if len(stories)<4 or ok<2:
         raise SystemExit('Insufficient fresh sources; preserved last edition.')
-    data={'updated':NOW.isoformat(timespec='seconds'),'stories':stories,'sourceCount':ok,'configuredCount':len(SOURCES),'unavailable':[n for n,es,_ in results if not es]}
+    data={'schemaVersion':2,'updated':NOW.isoformat(timespec='seconds'),'stories':stories,'sourceCount':ok,'configuredCount':len(SOURCES),'unavailable':[n for n,es,_ in results if not es]}
     path=ROOT/'live.json'
     tmp=path.with_suffix('.tmp')
     tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

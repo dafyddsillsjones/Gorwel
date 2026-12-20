@@ -1,5 +1,6 @@
 {
-  "updated": "2026-12-20T20:54:53+00:00",
+  "schemaVersion": 2,
+  "updated": "2026-12-20T21:02:06+00:00",
   "stories": [
     {
       "category": {
@@ -8,6 +9,8 @@
       },
       "title": "A community project trains women to become grassroots paralegals in Brazil",
       "lang": "en",
+      "note": "Inspired by community paralegal projects in other Latin American countries, Brazilians created a program to train women on legal empowerment and how to ensure access to justice",
+      "notePublisher": "Global Voices",
       "links": [
         {
           "title": "A community project trains women to become grassroots paralegals in Brazil",
@@ -23,31 +26,13 @@
     },
     {
       "category": {
-        "cy": "Hinsawdd a natur",
-        "en": "Climate & nature"
-      },
-      "title": "Climate Finance Must Protect Reproductive Rights in Bangladesh",
-      "lang": "en",
-      "links": [
-        {
-          "title": "Climate Finance Must Protect Reproductive Rights in Bangladesh",
-          "url": "https://www.ipsnews.net/2026/12/climate-finance-must-protect-reproductive-rights-in-bangladesh/",
-          "publisher": "Inter Press Service",
-          "author": "Maniza Habib and Jannatul Munia",
-          "license": "RSS",
-          "policy": "https://www.ipsnews.net/rss-feeds/",
-          "date": "2026-12-17T16:46:39+00:00",
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "category": {
         "cy": "Diwylliant a chymuned",
         "en": "Culture & community"
       },
       "title": "Oyá por nós: The Yoruba Deity Inspiring Rio de Janeiro’s Most Popular Carnival Samba in 2027",
       "lang": "en",
+      "note": "Brazil is a fascinating country to explore through the lens of Afro-Brazilian culture. Even after centuries of slavery, violence and colonial persecution, traditions brought from the African continent not only survived but also gained ground and continue to exert a profound influence on Brazilian popular culture.",
+      "notePublisher": "African Arguments",
       "links": [
         {
           "title": "Oyá por nós: The Yoruba Deity Inspiring Rio de Janeiro’s Most Popular Carnival Samba in 2027",
@@ -68,6 +53,8 @@
       },
       "title": "The private solution trap is deepening urban social inequality",
       "lang": "en",
+      "note": "Research across 34 countries shows how private coping weakens public services, widens inequality and undermines collective civic responsibility. Delhi’s winter air pollution has once again exposed a growing divide in how people experience the city. As the capital struggled with alarmingly high levels of air pollution, sales of air purifiers surged across the country. But,",
+      "notePublisher": "360info",
       "links": [
         {
           "title": "The private solution trap is deepening urban social inequality",
@@ -77,6 +64,28 @@
           "license": "CC BY 4.0",
           "policy": "https://360info.org/about-us/terms-of-use/",
           "date": "2026-12-18T07:51:45+00:00",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "category": {
+        "cy": "Gwyddoniaeth a data",
+        "en": "Science & data"
+      },
+      "title": "Tracking data on cyberattacks and security vulnerabilities",
+      "lang": "en",
+      "note": "Explore data on security vulnerabilities, those used in cyberattacks, malicious code, and reported data breaches.",
+      "notePublisher": "Our World in Data",
+      "links": [
+        {
+          "title": "Tracking data on cyberattacks and security vulnerabilities",
+          "url": "https://ourworldindata.org/cyberattacks",
+          "publisher": "Our World in Data",
+          "author": "Edouard Mathieu",
+          "license": "CC BY",
+          "policy": "https://ourworldindata.org/faqs",
+          "date": "2026-12-14T00:00:00+00:00",
           "lang": "en"
         }
       ]
