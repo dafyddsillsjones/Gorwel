@@ -13,7 +13,8 @@
     .bilingual-wordmark .welsh-name,.bilingual-wordmark .horizon-name{white-space:nowrap}
     .bilingual-wordmark .masthead-slash{font-size:.78em;font-weight:400;color:var(--blue)}
     @media(max-width:650px){.brand h1.bilingual-wordmark{font-size:clamp(2rem,8vw,3.6rem);gap:.05em .16em}}
-    @media print{.brand h1.bilingual-wordmark{font-size:32pt;gap:.16em}}
+    .next-update{font:600 .8rem/1.4 system-ui,sans-serif;color:var(--blue);font-variant-numeric:tabular-nums;margin:0;white-space:nowrap}
+    @media print{.next-update{display:none}.brand h1.bilingual-wordmark{font-size:32pt;gap:.16em}}
   </style>
   <script src="edition.js" defer></script>
   <script src="seed.js" defer></script>
@@ -34,6 +35,7 @@
     </header>
     <div class="edition-bar">
       <p class="edition-label" id="edition-label">Edition</p>
+      <p class="next-update" id="next-update" aria-label="Next scheduled update">Next update: calculating…</p>
       <nav aria-label="Reading options">
         
         <button type="button" class="utility" id="print-pdf" data-t="printPdf">Print / PDF</button>
@@ -75,5 +77,28 @@
     </footer>
   </div>
   <noscript><p lang="cy">JavaScript is required to display the edition.</p></noscript>
+  <script>
+    (() => {
+      const el = document.getElementById('next-update');
+      function nextScheduled(now) {
+        for (let offset = 0; offset <= 7; offset++) {
+          const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + offset, 19, 37));
+          if ((d.getUTCDay() === 0 || d.getUTCDay() === 3) && d > now) return d;
+        }
+      }
+      function tick() {
+        const now = new Date(), next = nextScheduled(now);
+        let seconds = Math.max(0, Math.ceil((next - now) / 1000));
+        const days = Math.floor(seconds / 86400); seconds %= 86400;
+        const hours = Math.floor(seconds / 3600); seconds %= 3600;
+        const minutes = Math.floor(seconds / 60); seconds %= 60;
+        const pad = n => String(n).padStart(2, '0');
+        el.textContent = 'Next scheduled update: ' + (days ? days + 'd ' : '') + pad(hours) + ':' + pad(minutes) + ':' + pad(seconds);
+        el.title = new Intl.DateTimeFormat('en-NZ', {dateStyle:'full', timeStyle:'short', timeZone:'Pacific/Auckland'}).format(next) + ' (NZ time). Actual publication may occur later.';
+      }
+      tick();
+      setInterval(tick, 1000);
+    })();
+  </script>
 </body>
 </html>
