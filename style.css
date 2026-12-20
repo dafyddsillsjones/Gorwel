@@ -160,3 +160,6 @@ details p{max-width:80ch;margin:.7rem 0}
  @top-center{content:"";width:100%;border-bottom:2pt solid #304e60;margin-bottom:3mm}
  @bottom-center{content:"";width:100%;border-top:2pt solid #304e60;margin-top:3mm}
 }
+
+.christmas-greeting{margin:0;font-size:.95rem;font-weight:700;color:#9b252b;white-space:nowrap}
+@media(max-width:650px){.edition-controls{flex-wrap:wrap}.christmas-greeting{width:100%}}
