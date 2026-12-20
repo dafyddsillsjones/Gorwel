@@ -6,8 +6,15 @@
   <meta name="description" content="Y Gorwel — independent comparative news and culture. Many voices, one world.">
   
   <meta name="theme-color" content="#2b4259">
-  <title>Y Gorwel | The Horizon</title>
+  <title>y Gorwel / the Horizon</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .brand h1.bilingual-wordmark{display:flex;align-items:baseline;flex-wrap:wrap;gap:.05em .19em;font-size:clamp(2.45rem,5.7vw,5.7rem);white-space:normal;letter-spacing:-.055em;line-height:1.04}
+    .bilingual-wordmark .welsh-name,.bilingual-wordmark .horizon-name{white-space:nowrap}
+    .bilingual-wordmark .masthead-slash{font-size:.78em;font-weight:400;color:var(--blue)}
+    @media(max-width:650px){.brand h1.bilingual-wordmark{font-size:clamp(2rem,8vw,3.6rem);gap:.05em .16em}}
+    @media print{.brand h1.bilingual-wordmark{font-size:32pt;gap:.16em}}
+  </style>
   <script src="edition.js" defer></script>
   <script src="seed.js" defer></script>
   <script src="app.js" defer></script>
@@ -17,12 +24,11 @@
   <div class="page">
     <header class="masthead">
       <div class="brand">
-        <h1 class="wordmark" aria-label="Y Gorwel"><span class="wordmark-y">y</span> <span>Gorwel</span></h1>
+        <h1 class="wordmark bilingual-wordmark" aria-label="y Gorwel / the Horizon"><span class="welsh-name" lang="cy"><span class="wordmark-y">y</span> Gorwel</span><span class="masthead-slash" aria-hidden="true">/</span><span class="horizon-name" lang="en">the Horizon</span></h1>
         <p class="strap"><span lang="en">Many voices, one world</span></p>
       </div>
       <div class="edition-controls">
         <p class="christmas-greeting" lang="cy">Nadolig llawen i Polly!</p>
-        <p class="english-title" lang="en">The Horizon</p>
 
       </div>
     </header>
