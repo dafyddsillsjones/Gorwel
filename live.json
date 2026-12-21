@@ -40,7 +40,17 @@
           "url": "https://www.anz.co.nz/content/dam/anzconz/documents/economics-and-market-research/2026/ANZ-GDP-Review-2026Q3.pdf",
           "date": "2026-12-17"
         }
-      ]
+      ],
+      "image": {
+        "file": "images/nz.webp",
+        "alt": "A view across the harbour towards Auckland’s city centre and Sky Tower.",
+        "caption": "Auckland waterfront (illustrative file photograph).",
+        "credit": "ThomasNiuNiu / Wikimedia Commons; cropped by MarketReview",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://www.marketreview.com/news/new-zealand-gdp-q3-2026/",
+        "original": "https://commons.wikimedia.org/wiki/File:AucklandCBD.jpg"
+      }
     },
     {
       "nz": false,
@@ -85,7 +95,16 @@
           "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2405_vLo0xd.pdf",
           "date": "2026-02-13"
         }
-      ]
+      ],
+      "image": {
+        "file": "images/ganges.jpg",
+        "alt": "A roadway and bridge beside the Ganges.",
+        "caption": "Ganges river crossing — illustrative photograph published with 360info’s analysis of the treaty.",
+        "credit": "Saradindu Bhattacharya / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://360info.org/thirty-years-of-ganges-data-gone-as-india-bangladesh-water-rift-deepens/"
+      }
     },
     {
       "nz": false,
@@ -124,7 +143,16 @@
           "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/",
           "date": "2026-12-16"
         }
-      ]
+      ],
+      "image": {
+        "file": "images/europe.jpg",
+        "alt": "António Costa and Volodymyr Zelenskyy sitting together in a meeting room.",
+        "caption": "European Council meeting, 16 December 2026.",
+        "credit": "© European Union, 2026",
+        "license": "Council reuse terms",
+        "licenseUrl": "https://www.consilium.europa.eu/about-site/copyright/",
+        "source": "https://www.consilium.europa.eu/en/media-galleries/european-council/meetings/2026-12-16-european-council/"
+      }
     },
     {
       "nz": false,
@@ -163,7 +191,16 @@
           "url": "https://www.unocha.org/publications/report/honduras/latin-america-and-caribbean-el-nino-southern-oscillation-enso-regional-analysis-november-2026",
           "date": "2026-12-17"
         }
-      ]
+      ],
+      "image": {
+        "file": "images/elnino.gif",
+        "alt": "Map of Pacific sea surface temperature anomalies in November 2026, with strong warming in the equatorial Pacific.",
+        "caption": "November 2026 relative sea surface temperature anomalies (NOAA’s figure 1).",
+        "credit": "NOAA Climate Prediction Center",
+        "license": "US government public domain",
+        "licenseUrl": "https://library.noaa.gov/blogs/news-research-highlights/question-of-the-quarter-noaacopyright",
+        "source": "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+      }
     }
   ]
 }

@@ -1,6 +1,6 @@
 """No paid API. Use a locally hosted open model to compare licensed RSS sources.
 Only source-backed, independently attributed articles are eligible."""
-import concurrent.futures, datetime as dt, email.utils, html, json, re, urllib.request, xml.etree.ElementTree as ET
+import concurrent.futures, datetime as dt, email.utils, html, json, re, hashlib, urllib.request, urllib.parse, xml.etree.ElementTree as ET
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 NOW=dt.datetime.now(dt.timezone.utc)
@@ -68,6 +68,53 @@ def pick(entries,nz):
   if not 3<=len(sources)<=4 or len({s['publisher'] for s in sources})!=len(sources) or len({s['url'] for s in sources})!=len(sources):continue
   groups.append((str(g.get('topic',''))[:200],sources))
  return groups
+def article_image(sources):
+ # Never assume a news article's general licence covers its photograph.
+ # Only use explicitly licensed, credited image metadata on vetted publishers.
+ allowed={'360info.org','globalvoices.org'}
+ for src in sources:
+  try:
+   page=src['url']; host=urllib.parse.urlparse(page).hostname
+   if host not in allowed:continue
+   req=urllib.request.Request(page,headers={'User-Agent':'Gorwel/3.1 (licensed image selection)'})
+   with urllib.request.urlopen(req,timeout=12) as r:
+    if urllib.parse.urlparse(r.geturl()).hostname not in allowed:continue
+    body=r.read(2_500_000).decode('utf-8','replace')
+   # JSON-LD ImageObject ties the licence/credit to one particular image.
+   for match in re.finditer(r'<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',body,re.I|re.S):
+    try:meta=json.loads(match.group(1))
+    except Exception:continue
+    def walk(obj):
+     if isinstance(obj,dict):
+      if obj.get('@type')=='ImageObject':yield obj
+      for v in obj.values():yield from walk(v)
+     elif isinstance(obj,list):
+      for v in obj:yield from walk(v)
+    for obj in walk(meta):
+     caption=clean(str(obj.get('caption','')))
+     image_url=obj.get('contentUrl') or obj.get('url')
+     # Credit must be explicitly tied to the image and licence. Restrict to
+     # Wikimedia-credit captions with a named creator; no inference from page-wide terms.
+     m=re.search(r'([^.!?]{2,100}?),\s*Wikimedia Commons,?\s*CC[ -]BY(?:[ -](SA))?[ -]([34]\.0)',caption,re.I)
+     if not m or not isinstance(image_url,str):continue
+     author=m.group(1).strip(' ,;:')
+     if not author or len(author.split())>10:continue
+     parsed=urllib.parse.urlparse(image_url)
+     if parsed.scheme!='https' or parsed.hostname not in allowed:continue
+     request=urllib.request.Request(image_url,headers={'User-Agent':'Gorwel/3.1 (licensed image selection)'})
+     with urllib.request.urlopen(request,timeout=15) as r:
+      if urllib.parse.urlparse(r.geturl()).hostname not in allowed:continue
+      blob=r.read(4_000_001)
+     if len(blob)>4_000_000:continue
+     ext='jpg' if blob.startswith(b'\xff\xd8\xff') else 'png' if blob.startswith(b'\x89PNG\r\n\x1a\n') else 'gif' if blob[:6] in (b'GIF87a',b'GIF89a') else 'webp' if blob.startswith(b'RIFF') and blob[8:12]==b'WEBP' else None
+     if not ext:continue
+     path='images/'+hashlib.sha256(blob).hexdigest()[:20]+'.'+ext
+     (ROOT/'images').mkdir(exist_ok=True);(ROOT/path).write_bytes(blob)
+     kind='by-sa' if m.group(2) else 'by'; version=m.group(3)
+     return dict(file=path,alt='Image published with '+src['publisher']+' coverage',caption=caption[:450],credit=author+' / Wikimedia Commons',license='CC '+kind.upper()+' '+version,licenseUrl='https://creativecommons.org/licenses/'+kind+'/'+version+'/',source=page)
+  except Exception as exc:print('No licensed image:',src['publisher'],str(exc),flush=True)
+ return None
+
 def write(topic,sources,nz):
  data=[{k:v for k,v in e.items() if k in ('publisher','title','description','date')} for e in sources]
  prompt='''Write a 250–400 word original comparative article using only the facts supplied. Each source must discuss the very same event or specific issue. If that is false or the evidence is too thin to write 250 words without speculation, return {"eligible":false}. Distinguish publisher reporting from the position of a person quoted; compare what the sources actually emphasise, and name EVERY publisher in the perspectives section. Clearly attribute assertions, identify uncertainty, do not manufacture differences or forecast outcomes. Do not reproduce source sentences. Avoid sensationalism. Return {"eligible":true,"title":"...","category":"...","what":"...","perspectives":"...","next":"..."}. Topic: '''+topic+' Evidence: '+json.dumps(data,ensure_ascii=False)
@@ -97,7 +144,10 @@ def main():
    if used.intersection(s['url'] for s in ss):continue
    try:article=write(topic,ss,nz)
    except Exception as e:print('Generation error',e);continue
-   if article:chosen.append(article);used.update(s['url'] for s in ss)
+   if article:
+    picture=article_image(ss)
+    if picture:article['image']=picture
+    chosen.append(article);used.update(s['url'] for s in ss)
   # Select another topic first; if a region cannot supply enough eligible stories,
   # carry forward only that slot, explicitly dated, rather than create a single-source story.
   for s in old['stories']:

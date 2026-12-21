@@ -17,6 +17,15 @@ function render(){
   copy.append(node('span','story-number',String(i+1)),content);content.append(node('p','story-category',s.nz?'AOTEAROA NEW ZEALAND · '+s.category:s.category),node('h3','',s.title));
   content.append(node('p','source-date','Story edition · '+date(s.published||edition.updated)));
   const prose=node('div','article-prose');
+  if(s.image&&/^images\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|gif|webp)$/.test(s.image.file)&&s.image.credit&&s.image.source){
+    const i=s.image,fig=node('figure','story-figure'),img=node('img','story-image'),cap=node('figcaption','');
+    img.alt=i.alt||i.caption||'Illustration accompanying the story';img.loading='lazy';img.decoding='async';
+    img.src=i.file;img.addEventListener('error',()=>{if(!img.dataset.retried&&location.protocol!=='file:'){img.dataset.retried='1';img.src='https://raw.githubusercontent.com/dafyddsillsjones/Gorwel/main/'+i.file}else fig.hidden=true});
+    const a=link('',i.source);a.append(img);fig.append(a);
+    cap.append(node('span','image-caption',i.caption||''),node('span','image-credit',i.credit+' · '),link(i.license||'Image rights',i.licenseUrl),node('span','',' · '),link('Image source',i.source));
+    if(i.original){cap.append(node('span','',' · '),link('Original',i.original))}
+    fig.append(cap);prose.append(fig);
+  }
   for(const sec of s.sections){prose.append(node('h4','subheading',sec.heading));for(const line of sec.text.split(/\n\s*\n/))prose.append(node('p','',line))}
   content.append(prose,node('p','source-heading','Read the original sources'));
   const ul=node('ul','source-links');

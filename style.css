@@ -165,3 +165,14 @@ details p{max-width:80ch;margin:.7rem 0}
 @media(max-width:650px){.edition-controls{flex-wrap:wrap}.christmas-greeting{width:100%}}
 .article-prose .subheading{font:700 .92rem/1.35 system-ui,sans-serif;color:var(--blue);margin:.85rem 0 .15rem}
 .article-prose .subheading + p{margin-top:.15rem}
+
+/* A single editorial image per story, with original attribution. */
+.story-figure{float:right;width:44%;max-width:380px;margin:.2rem 0 .8rem 1.15rem;break-inside:avoid}
+.story-figure[hidden]{display:none}
+.story-figure a{display:inline;color:inherit}
+.story-figure .story-image{display:block;width:100%;height:auto;max-height:275px;object-fit:contain;background:#f5f6f5;border:1px solid #d3d8dc}
+.story-figure figcaption{font:.72rem/1.45 system-ui,sans-serif;color:var(--muted);margin-top:.45rem}
+.story-figure .image-caption{display:block;color:var(--blue);font-weight:600}
+.article-prose::after{content:"";display:block;clear:both}
+@media(max-width:650px){.story-figure{float:none;width:100%;max-width:none;margin:.5rem 0 .85rem}.story-figure .story-image{max-height:260px}}
+@media print{.story-figure{width:42%;max-width:65mm;margin:1mm 0 2mm 3mm}.story-figure .story-image{max-height:48mm}.story-figure figcaption{font-size:6.5pt}}
