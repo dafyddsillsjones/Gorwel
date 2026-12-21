@@ -33,7 +33,7 @@ function render(){
  });
  for(const [key,id] of [['listening','listening'],['poetry','poems'],['science','science']]){
   const box=$(id);box.replaceChildren();
-  for(const item of archive[key]||[]){const a=node('article','listing');a.append(link(text(item.label)||text(item.title)||item.publisher,item.url),node('p','',item.publisher||''));if(text(item.summary))a.append(node('p','listing-summary',text(item.summary)));box.append(a)}
+  for(const item of archive[key]||[]){if(key==='listening'&&String(item.lang||'').toLowerCase()!=='en')continue;if(key==='poetry'&&/llenyddiaeth cymru|literature wales/i.test(item.publisher||''))continue;const a=node('article','listing');a.append(link(text(item.label)||text(item.title)||item.publisher,item.url),node('p','',item.publisher||''));if(text(item.summary))a.append(node('p','listing-summary',text(item.summary)));box.append(a)}
  }
  $('other-sources').replaceChildren(...[...sources].map(([n,u])=>{const li=node('li');li.append(link(n,u));return li}));
  document.querySelector('[data-t="aboutText"]').textContent='Y Gorwel compares coverage of the same issue by three or more distinct sources. One story concerns Aotearoa New Zealand. Each edition separates reported events, perspectives and unresolved questions. Automated editions are AI-assisted and may contain errors.';
@@ -42,6 +42,11 @@ function render(){
 }
 $('print-pdf').addEventListener('click',()=>window.print());
 let large=false;$('type-toggle').addEventListener('click',()=>{large=!large;document.documentElement.classList.toggle('large-type',large);$('type-toggle').textContent=large?'Standard text':'Larger text'});
+const scienceSection=$('science').closest('section');
+const listeningSection=$('listening').closest('section');
+scienceSection.parentElement.prepend(scienceSection);
+scienceSection.style.marginTop='0';
+listeningSection.style.marginTop='1.5rem';
 render();
 async function refresh(){
  if(location.protocol==='file:')return;
