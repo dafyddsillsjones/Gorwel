@@ -1,0 +1,42 @@
+name: Update Y Gorwel
+on:
+  schedule:
+    - cron: '37 19 * * 0,3'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/update.py', '.github/workflows/update-gorwel.yml']
+permissions:
+  contents: write
+concurrency:
+  group: gorwel-feeds
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install local model runtime
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          if ! curl -fsS http://127.0.0.1:11434/api/tags >/dev/null; then
+            OLLAMA_HOST=127.0.0.1:11434 ollama serve >/tmp/ollama.log 2>&1 &
+            for i in $(seq 1 30); do curl -fsS http://127.0.0.1:11434/api/tags >/dev/null && break; sleep 2; done
+          fi
+          ollama pull qwen3:4b
+      - run: python scripts/update.py
+      - name: Save comparative edition
+        run: |
+          git config user.name "Gorwel editorial bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add live.json images/
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh comparative news edition"
+            git pull --rebase origin main
+            git push
+          fi
