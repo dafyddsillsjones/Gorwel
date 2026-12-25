@@ -1,206 +1,179 @@
 {
   "schemaVersion": 3,
-  "mode": "seed",
-  "updated": "2026-12-20T23:00:00Z",
+  "mode": "automated",
+  "updated": "2026-12-25",
   "stories": [
     {
       "nz": true,
-      "category": "Economy",
-      "title": "New Zealand’s recovery resumes, but below expectations",
+      "category": "Aotearoa · Local democracy",
+      "title": "Auckland councillors censure the mayor and seek changes in conduct",
       "sections": [
         {
           "heading": "What happened",
-          "text": "New Zealand’s economy expanded by 0.3 per cent in the September quarter, according to figures released by Stats NZ on 17 December. The previous quarter’s growth was revised down to zero and per-person output rose by only 0.1 per cent in September. The recovery is therefore uneven: service industries contributed to growth, while goods-producing and primary industries contracted. Construction was a particular drag. The annual increase in GDP was 1.7 per cent."
+          "text": "On 23 December, Auckland councillors formally censured Mayor Wayne Brown following his conduct towards journalist Anna Fifield at a public function earlier in the month. Brown acknowledged a serious breach of the council's code of conduct. Councillors requested that he pay for coaching to address his behaviour and agreed to begin a process concerning further complaints. Brown has apologised, plans to take leave until February, and has said he will remain in office."
         },
         {
           "heading": "Perspectives from the sources",
-          "text": "Stats NZ emphasises the composition of the recovery rather than drawing conclusions about economic policy. Its data show that the economy’s aggregate improvement masks weakness in important sectors. Reuters, by contrast, reports the release mainly as a disappointment relative to expectations: economists had anticipated a stronger quarterly increase, as had the Reserve Bank. That interpretation places the figures in the context of inflation and monetary policy. ANZ’s economists also describe the result as weaker than forecast, but argue that the recovery is continuing and gradually extending across the economy. They caution that revisions to historical data complicate attempts to judge underlying momentum. These are different readings of the same evidence, rather than contradictory accounts of the headline number."
+          "text": "1News concentrates on the council's unanimous decision and the disagreement among councillors about whether a stronger response was appropriate. RNZ's account, republished by The Spinoff, also gives space to Brown's stated intention to return to his elected duties and to Fifield's response to the council process. Associated Press places the decision in the wider context of the mayor's relationship with journalists and the proposed external investigation. Auckland Council's statement before the meeting supplies the institutional context: its chief executive distinguished the immediate council response from the handling of formal complaints. The sources describe the same decision, but illuminate different aspects of accountability, press scrutiny and procedural fairness."
         },
         {
           "heading": "What next?",
-          "text": "The central question is whether businesses and households will experience a broader improvement in 2027. The revised figures make it important to distinguish a single quarter’s growth from a durable recovery. Further labour-market, spending and inflation data will help establish whether the service-sector expansion is spreading to weaker parts of the economy. The next GDP release is due in March 2027."
+          "text": "The censure is a public judgement about conduct, not the removal of an elected mayor. The next questions are whether the proposed coaching produces a sustained change, how further complaints are investigated, and whether councillors and journalists can expect a more constructive working relationship. Brown's response should be judged against his subsequent conduct rather than his promises alone."
         }
       ],
       "links": [
         {
-          "publisher": "Stats NZ",
-          "title": "Gross domestic product: September 2026 quarter",
-          "url": "https://www.stats.govt.nz/information-releases/gross-domestic-product-september-2026-quarter/",
-          "date": "2026-12-17"
+          "publisher": "1News",
+          "title": "‘I'm a straight shooter’: Wayne Brown responds to censure over conduct",
+          "url": "https://www.1news.co.nz/2026/12/23/im-a-straight-shooter-wayne-brown-responds-to-censure-over-conduct/",
+          "date": "2026-12-23"
         },
         {
-          "publisher": "Reuters",
-          "title": "New Zealand economy grows in Q3 but misses forecasts",
-          "url": "https://www.investing.com/news/economy-news/new-zealand-economy-grows-in-q3-misses-forecasts-5091125",
-          "date": "2026-12-17"
+          "publisher": "RNZ (via The Spinoff)",
+          "title": "Auckland councillors vote to censure mayor Wayne Brown",
+          "url": "https://thespinoff.co.nz/politics/23-12-2026/auckland-councillors-vote-to-censure-mayor-wayne-brown",
+          "date": "2026-12-23"
         },
         {
-          "publisher": "ANZ Economics",
-          "title": "Q3 GDP Review: Recovery more gradual than previously thought",
-          "url": "https://www.anz.co.nz/content/dam/anzconz/documents/economics-and-market-research/2026/ANZ-GDP-Review-2026Q3.pdf",
-          "date": "2026-12-17"
+          "publisher": "Associated Press",
+          "title": "New Zealand mayor is censured by Auckland Council for allegedly threatening a reporter",
+          "url": "https://apnews.com/article/849e53001f3b87a8a4adeab7c50e3b9b",
+          "date": "2026-12-23"
+        },
+        {
+          "publisher": "Auckland Council",
+          "title": "Extraordinary Governing Body meeting to be held",
+          "url": "https://ourauckland.aucklandcouncil.govt.nz/news/2026/12/extraordinary-governing-body-meeting-to-be-held/",
+          "date": "2026-12-22"
         }
       ],
-      "image": {
-        "file": "images/nz.webp",
-        "alt": "A view across the harbour towards Auckland’s city centre and Sky Tower.",
-        "caption": "Auckland waterfront (illustrative file photograph).",
-        "credit": "ThomasNiuNiu / Wikimedia Commons; cropped by MarketReview",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://www.marketreview.com/news/new-zealand-gdp-q3-2026/",
-        "original": "https://commons.wikimedia.org/wiki/File:AucklandCBD.jpg"
-      }
+      "published": "2026-12-25"
     },
     {
       "nz": false,
-      "category": "South Asia · Water",
-      "title": "The Ganges treaty expires: can India and Bangladesh negotiate a replacement?",
+      "category": "Europe · Peace and diplomacy",
+      "title": "Ukraine's Christmas truce raises the prospect of a longer pause",
       "sections": [
         {
           "heading": "What happened",
-          "text": "The agreement between India and Bangladesh governing the sharing of Ganges water reached the end of its thirty-year term on 12 December without a successor agreement. The river is essential to agriculture, freshwater supplies and ecosystems downstream in Bangladesh. The treaty’s expiry leaves uncertainty about the arrangements for the next dry season, when competition over water is particularly consequential."
+          "text": "A temporary holiday ceasefire between Russia and Ukraine is under way, but both sides have accused the other of violating it. Ukraine and several European partners are pressing for a continuous pause into January rather than a series of separate holiday truces. The agreement is a limited diplomatic development in a war whose fundamental political disagreements remain unresolved."
         },
         {
           "heading": "Perspectives from the sources",
-          "text": "Reporting from Bangladesh, The Daily Star focuses on the immediate diplomatic impasse. It reports that the country’s water resources minister was awaiting further communication from India, despite repeated requests for formal negotiations. The Business Standard examines the underlying negotiating differences, reporting that Bangladesh wants a new agreement rather than simply extending the existing treaty. Its account puts these demands in the context of longstanding criticism of the allocation framework. Reuters, reporting before the deadline, frames the dispute in terms of strained bilateral relations and competing approaches to negotiations. It notes Bangladesh’s preference for a bilateral settlement while retaining international mediation as a possible alternative. The three reports agree that talks have not kept pace with the deadline, but place different weight on practical water security, the substance of the treaty and the diplomatic context. An Indian government parliamentary answer in February already acknowledged that renewal discussions had not begun at that point."
+          "text": "Associated Press emphasises the gap between the declared truce and the conflicting accounts of compliance, while also noting the human significance of recent prisoner exchanges. Reuters reports on the diplomatic mechanics, including Kyiv's description of a potential American monitoring role and Moscow's response to proposals for a longer ceasefire. Euronews, in a report by Mathilde Augustin, foregrounds the joint call by Ukraine and European allies for an uninterrupted ceasefire. Its account places the holiday arrangements within an effort to create space for further negotiations. These perspectives highlight three different tests of the initiative: relief for affected people, confidence in how commitments are monitored, and the political prospects for extending the agreement."
         },
         {
           "heading": "What next?",
-          "text": "The important distinction is between the treaty’s expiry and an actual breakdown of water supplies: the former has occurred, while the future distribution remains unresolved. The reporting points towards an urgent need for a mutually agreed negotiating process. Whether the governments can establish one before the next dry season, and how any new deal would address downstream needs, are the questions to follow."
+          "text": "The immediate evidence to watch is whether the pause is observed and whether all parties accept an extension. Claims about violations need corroboration, and a temporary reduction in fighting should not be confused with a settlement. Continued humanitarian cooperation and credible negotiations would provide grounds for cautious optimism, but a lasting peace remains uncertain."
         }
       ],
       "links": [
         {
-          "publisher": "The Daily Star",
-          "title": "Dhaka pursues talks as Ganges treaty expires",
-          "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/dhaka-pursues-talks-ganges-treaty-expires-4359246",
-          "date": "2026-12-13"
-        },
-        {
-          "publisher": "The Business Standard",
-          "title": "Ganges water treaty expires with no renewal talks underway",
-          "url": "https://www.tbsnews.net/foreign-policy/ganges-water-treaty-expires-no-renewal-talks-underway-1630311",
-          "date": "2026-12-11"
+          "publisher": "Associated Press",
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "url": "https://apnews.com/article/e3b92129ffc2db9cc4e56f2ef914c482",
+          "date": "2026-12-24"
         },
         {
           "publisher": "Reuters",
-          "title": "India, Bangladesh face fresh diplomatic challenge as water treaty set to expire",
-          "url": "https://www.reuters.com/world/india/india-bangladesh-face-fresh-diplomatic-challenge-water-treaty-set-expire-2026-12-08/",
-          "date": "2026-12-08"
+          "title": "US to monitor Christmas ceasefire in Ukraine, Kyiv says",
+          "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/",
+          "date": "2026-12-24"
         },
         {
-          "publisher": "Indian Ministry of External Affairs",
-          "title": "Parliamentary answer on the Ganga water sharing treaty",
-          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2405_vLo0xd.pdf",
-          "date": "2026-02-13"
+          "publisher": "Euronews",
+          "title": "Ukraine and allies call on Russia to extend Christmas truce into January",
+          "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
+          "date": "2026-12-24"
         }
       ],
-      "image": {
-        "file": "images/ganges.jpg",
-        "alt": "A roadway and bridge beside the Ganges.",
-        "caption": "Ganges river crossing — illustrative photograph published with 360info’s analysis of the treaty.",
-        "credit": "Saradindu Bhattacharya / Wikimedia Commons",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://360info.org/thirty-years-of-ganges-data-gone-as-india-bangladesh-water-rift-deepens/"
-      }
+      "published": "2026-12-25"
     },
     {
       "nz": false,
-      "category": "Europe · Diplomacy",
-      "title": "Europe backs Ukraine as accession talks move forward",
+      "category": "Europe · Technology and rights",
+      "title": "Dutch court puts bystanders' privacy at the centre of wearable technology",
       "sections": [
         {
           "heading": "What happened",
-          "text": "European Union leaders met in Brussels on 16 December and agreed to make progress towards opening the remaining parts of Ukraine’s negotiations to join the bloc. The meeting was also concerned with European support for Ukraine and the search for a lasting peace. The diplomatic developments took place against the continuing war and discussions about future funding, security and reconstruction."
+          "text": "On 24 December, an Amsterdam court ordered Meta to stop selling its camera-equipped glasses in the Netherlands. The interim decision also restricts the company's use of recordings involving people living in the country for AI training. Consumer and digital rights organisations brought the case, arguing that discreet recording threatens the privacy of people who have not chosen to use the devices. Meta disputes the court's judgement and intends to appeal."
         },
         {
           "heading": "Perspectives from the sources",
-          "text": "Reuters focuses on accession itself, explaining how the bloc’s negotiations are organised into groups of policy areas and why opening the remaining groups does not equate to immediate membership. Its account notes the political difficulty of reaching agreement among member states and the formidable work still required. The Associated Press situates the same summit within a broader international relationship: its reporting emphasises the public support offered to Ukraine’s president by European leaders in the context of disagreement with Washington over the pursuit of peace. It also highlights defence cooperation and discussion of financing for 2027. The European Council’s own account is an institutional statement rather than independent journalism. It stresses European solidarity and the protection of civilian infrastructure, alongside the bloc’s broader economic and security agenda. Together, these accounts distinguish the practical accession procedure, the political symbolism of the summit, and the commitments the EU itself wants to emphasise."
+          "text": "Reuters situates the dispute within European privacy regulation and the wider international scrutiny of wearable cameras. It highlights the court's view that a manufacturer cannot place the entire responsibility for privacy on customers. Associated Press pays particular attention to the effect on bystanders: the possibility that ordinary-looking glasses could be recording may change how freely people behave around strangers. The Wall Street Journal emphasises the corporate response, reporting Meta's challenge to the court's understanding of the product's safeguards. Together, these accounts distinguish the responsibility of technology companies, the everyday social consequences of pervasive recording and the company's defence of its product."
         },
         {
           "heading": "What next?",
-          "text": "Opening negotiations is a step towards possible membership, not a guarantee of admission or a timetable for it. The effectiveness of Europe’s commitments will depend on subsequent decisions, sustained agreement between governments and the progress of negotiations. The immediate questions concern what financial and security support is actually agreed, and whether the political backing can translate into meaningful diplomatic progress."
+          "text": "The decision is limited to the Netherlands and is not the final outcome of an appeal. Its wider importance lies in the question of which safeguards are needed before wearable cameras become commonplace. Product design, regulatory guidance and future court decisions may clarify how the benefits of hands-free computing can coexist with the privacy of people nearby."
         }
       ],
       "links": [
         {
           "publisher": "Reuters",
-          "title": "EU leaders agree Ukraine can take further step in membership bid",
-          "url": "https://www.reuters.com/world/eu-leaders-agree-ukraine-can-take-further-step-membership-bid-2026-12-17/",
+          "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "Associated Press",
+          "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+          "url": "https://apnews.com/article/18dbbeb3bfd5f4401945d70ae9c43b5f",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "The Wall Street Journal",
+          "title": "Meta to appeal Dutch ban on smartglasses sale",
+          "url": "https://www.wsj.com/tech/meta-to-appeal-dutch-ban-on-smartglasses-sale-d8ea6c95",
+          "date": "2026-12-24"
+        }
+      ],
+      "published": "2026-12-25"
+    },
+    {
+      "nz": false,
+      "category": "Latin America · Justice",
+      "title": "Venezuela investigation reaches a new stage at the International Criminal Court",
+      "sections": [
+        {
+          "heading": "What happened",
+          "text": "On 17 December, the International Criminal Court made public arrest warrants for two senior Venezuelan security officials, Alexander Enrique Granko Arteaga and Iván Rafael Hernández Dala. The warrants concern alleged crimes against humanity committed between 2017 and 2020. Originally issued confidentially in October 2025, they are the first warrants to be made public in this ICC investigation. The allegations have not been established by a criminal trial, and the suspects retain the presumption of innocence."
+        },
+        {
+          "heading": "Perspectives from the sources",
+          "text": "The ICC's official announcement explains the judicial decision to release redacted warrants and the expectation that greater transparency may encourage witnesses to cooperate. Associated Press places the development in the history of the court's investigation of alleged repression in Venezuela. Human Rights Watch welcomes the warrants while emphasising the importance of cooperation and accountability. Amnesty International approaches the decision principally through the experiences and rights of victims, arguing that international proceedings matter when domestic systems fail to provide justice. The court supplies the procedural facts, the news report supplies wider context, and the two advocacy organisations explain why the decision matters from a human rights perspective."
+        },
+        {
+          "heading": "What next?",
+          "text": "Public warrants do not guarantee arrests or convictions. Progress depends on cooperation with the court, protection for witnesses and fair legal proceedings. The investigation is significant because it offers a possible route to individual accountability, rather than treating allegations of systematic abuse solely as a matter of political negotiation."
+        }
+      ],
+      "links": [
+        {
+          "publisher": "International Criminal Court",
+          "title": "Situation in Venezuela I: ICC judges unseal arrest warrants",
+          "url": "https://www.icc-cpi.int/news/situation-venezuela-i-icc-judges-unseal-arrest-warrants-against-alexander-enrique-granko",
           "date": "2026-12-17"
         },
         {
           "publisher": "Associated Press",
-          "title": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin",
-          "url": "https://apnews.com/article/17f3e3d451d25f20d9a5e1d25f844dc5",
+          "title": "ICC unseals arrest warrants for 2 Venezuelan officials in crimes against humanity probe",
+          "url": "https://apnews.com/article/1dea8c8d98ff689f354f8aa738a90ef7",
           "date": "2026-12-17"
         },
         {
-          "publisher": "European Council",
-          "title": "European Council meeting: 16 December 2026",
-          "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/",
-          "date": "2026-12-16"
-        }
-      ],
-      "image": {
-        "file": "images/europe.jpg",
-        "alt": "António Costa and Volodymyr Zelenskyy sitting together in a meeting room.",
-        "caption": "European Council meeting, 16 December 2026.",
-        "credit": "© European Union, 2026",
-        "license": "Council reuse terms",
-        "licenseUrl": "https://www.consilium.europa.eu/about-site/copyright/",
-        "source": "https://www.consilium.europa.eu/en/media-galleries/european-council/meetings/2026-12-16-european-council/"
-      }
-    },
-    {
-      "nz": false,
-      "category": "Latin America · Climate",
-      "title": "El Niño: early action could reduce the human cost",
-      "sections": [
-        {
-          "heading": "What happened",
-          "text": "Forecasters expect intense El Niño conditions to continue into the opening months of 2027, with consequences extending beyond the peak of Pacific warming. Latin America and the Caribbean face differing risks, including heavy rainfall in some locations and drought in others. The scientific forecasts provide an opportunity to prepare, but do not establish precisely what will happen in every community."
-        },
-        {
-          "heading": "Perspectives from the sources",
-          "text": "Writing for Inter Press Service, the FAO’s Máximo Torero makes a policy case for anticipatory action. He argues that governments already have useful scientific information and should not wait until farmers and vulnerable households have suffered losses before responding. The US National Oceanic and Atmospheric Administration approaches the issue from the standpoint of climate science. Its 10 December discussion reports a probability exceeding 81 per cent that strong or very strong El Niño conditions will persist through January–March 2027. Its assessment concerns the ocean-atmosphere phenomenon rather than a prediction of specific humanitarian outcomes. The UN Office for the Coordination of Humanitarian Affairs examines regional consequences, highlighting the pressure on household food supplies in drought-affected Central America and the risk of water shortages in the Caribbean. It also warns that impacts may continue after the climatic peak. These perspectives complement one another: NOAA identifies the hazard, OCHA assesses vulnerability, and the IPS commentary argues for action before the damage occurs."
-        },
-        {
-          "heading": "What next?",
-          "text": "The test for the coming months is whether forecasts translate into effective assistance and protection of livelihoods. Readiness must be sensitive to regional differences: a single warning cannot determine the right response in every country. The OCHA assessment makes the timing of food insecurity particularly important, since its effects could intensify as the immediate weather shock subsides."
-        }
-      ],
-      "links": [
-        {
-          "publisher": "Inter Press Service",
-          "title": "El Niño: We have the tools to prevent it from becoming a crisis",
-          "url": "https://www.ipsnews.net/2026/12/el-nino-we-have-the-tools-to-prevent-it-from-becoming-a-crisis/",
+          "publisher": "Human Rights Watch",
+          "title": "ICC Unseals Venezuela Arrest Warrants",
+          "url": "https://www.hrw.org/news/2026/12/18/icc-unseals-venezuela-arrest-warrants",
           "date": "2026-12-18"
         },
         {
-          "publisher": "NOAA Climate Prediction Center",
-          "title": "ENSO Diagnostic Discussion, 10 December 2026",
-          "url": "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
-          "date": "2026-12-10"
-        },
-        {
-          "publisher": "UN OCHA",
-          "title": "Latin America and Caribbean: El Niño regional analysis",
-          "url": "https://www.unocha.org/publications/report/honduras/latin-america-and-caribbean-el-nino-southern-oscillation-enso-regional-analysis-november-2026",
+          "publisher": "Amnesty International",
+          "title": "Venezuela: ICC arrest warrants bring victims one step closer to justice",
+          "url": "https://www.amnesty.org/en/latest/news/2026/12/venezuela-icc-arrest-warrants-bring-victims-one-step-closer-to-justice/",
           "date": "2026-12-17"
         }
       ],
-      "image": {
-        "file": "images/elnino.gif",
-        "alt": "Map of Pacific sea surface temperature anomalies in November 2026, with strong warming in the equatorial Pacific.",
-        "caption": "November 2026 relative sea surface temperature anomalies (NOAA’s figure 1).",
-        "credit": "NOAA Climate Prediction Center",
-        "license": "US government public domain",
-        "licenseUrl": "https://library.noaa.gov/blogs/news-research-highlights/question-of-the-quarter-noaacopyright",
-        "source": "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
-      }
+      "published": "2026-12-25"
     }
   ]
 }
