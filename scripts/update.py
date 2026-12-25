@@ -288,6 +288,3 @@ def main():
  d=dict(schemaVersion=3,mode='automatic',updated=NOW.isoformat(),stories=new)
  tmp=ROOT/'live.tmp';tmp.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n');tmp.replace(ROOT/'live.json');print(f'Published {accepted} new stories; {4-accepted} retained.',flush=True)
 if __name__=='__main__':main()
-
- tmp=ROOT/'live.tmp';tmp.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n');tmp.replace(ROOT/'live.json')
-if __name__=='__main__':main()
