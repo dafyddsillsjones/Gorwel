@@ -1,11 +1,7 @@
 name: Update Y Gorwel
 on:
-  schedule:
-    - cron: '37 19 * * 0,3'
+  # Automatic updates are now handled by the ChatGPT scheduled task.
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['scripts/update.py', '.github/workflows/update-gorwel.yml']
 permissions:
   contents: write
 concurrency:
