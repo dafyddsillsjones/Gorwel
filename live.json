@@ -47,7 +47,17 @@
           "date": "2026-12-22"
         }
       ],
-      "published": "2026-12-25"
+      "published": "2026-12-25",
+      "image": {
+        "file": "images/nz.webp",
+        "alt": "A view across the harbour towards Auckland’s city centre and Sky Tower.",
+        "caption": "Auckland city centre and waterfront, October 2026 (illustrative file photograph; not the council meeting).",
+        "credit": "ThomasNiuNiu / Wikimedia Commons; cropped by MarketReview",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:AucklandCBD.jpg",
+        "original": "https://commons.wikimedia.org/wiki/File:AucklandCBD.jpg"
+      }
     },
     {
       "nz": false,
@@ -87,7 +97,16 @@
           "date": "2026-12-24"
         }
       ],
-      "published": "2026-12-25"
+      "published": "2026-12-25",
+      "image": {
+        "file": "images/europe.jpg",
+        "alt": "António Costa and Volodymyr Zelenskyy sitting together in a meeting room.",
+        "caption": "António Costa and Volodymyr Zelenskyy at the European Council on 16 December 2026 (file photograph; before the Christmas truce).",
+        "credit": "© European Union, 2026",
+        "license": "Council reuse terms",
+        "licenseUrl": "https://www.consilium.europa.eu/about-site/copyright/",
+        "source": "https://www.consilium.europa.eu/en/media-galleries/european-council/meetings/2026-12-16-european-council/"
+      }
     },
     {
       "nz": false,
