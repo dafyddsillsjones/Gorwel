@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "mode": "automated",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "stories": [
     {
       "nz": true,
@@ -58,6 +58,53 @@
         "source": "https://commons.wikimedia.org/wiki/File:AucklandCBD.jpg",
         "original": "https://commons.wikimedia.org/wiki/File:AucklandCBD.jpg"
       }
+    },
+    {
+      "nz": false,
+      "uk": true,
+      "category": "Technology and society",
+      "title": "Britain's Christmas broadcast raises questions about technology and human values",
+      "published": "2026-12-27",
+      "sections": [
+        {
+          "heading": "What happened",
+          "text": "In his Christmas Day broadcast, King Charles III reflected on the social consequences of rapidly developing technologies. He argued that technological progress should not displace the human capacity to care for others, and acknowledged both its benefits and dangers. Recorded at Highgrove in Gloucestershire, the address connected these concerns with religious traditions and the work of people supporting their communities."
+        },
+        {
+          "heading": "Perspectives from the sources",
+          "text": "Reuters places the address alongside the king's involvement in discussions with technology companies about AI safety. The Guardian relates the message to Britain's wider debate about the opportunities and hazards of artificial intelligence, including its potential medical applications. ABC News Australia, reporting from a different national perspective, highlights the message's appeal to community responsibility and its use of the Highgrove setting. Associated Press, in its report carried by CBS News, makes a useful distinction: the speech discussed technology generally without explicitly naming AI. Taken together, the accounts show how a general moral argument has been interpreted in the context of a specific technological debate."
+        },
+        {
+          "heading": "What next?",
+          "text": "The broadcast offers an ethical position rather than a new regulatory policy. The practical questions are how governments and technology developers will turn broad commitments to human welfare into measurable safeguards, and how the communities affected by new systems will be involved in those decisions. The benefits and risks should be assessed through evidence rather than through either reassurance or alarm alone."
+        }
+      ],
+      "links": [
+        {
+          "publisher": "Reuters",
+          "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+          "url": "https://www.reuters.com/world/uk/britains-queen-camilla-miss-christmas-church-service-she-recovers-flu-2026-12-25/",
+          "date": "2026-12-25"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+          "date": "2026-12-25"
+        },
+        {
+          "publisher": "ABC News Australia",
+          "title": "King Charles' Christmas Day message warns of 'great harm' posed by new technologies",
+          "url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784",
+          "date": "2026-12-26"
+        },
+        {
+          "publisher": "Associated Press (via CBS News)",
+          "title": "King Charles, in Christmas speech, says technology must not eclipse humanity or compassion",
+          "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
+          "date": "2026-12-25"
+        }
+      ]
     },
     {
       "nz": false,
