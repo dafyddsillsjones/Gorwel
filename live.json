@@ -1,63 +1,47 @@
 {
   "schemaVersion": 3,
   "mode": "automated",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28T00:48:20.612Z",
   "stories": [
     {
       "nz": true,
-      "category": "Aotearoa · Local democracy",
-      "title": "Auckland councillors censure the mayor and seek changes in conduct",
+      "category": "Aotearoa · Environment",
+      "title": "Te Arawa lakes strengthen protections against invasive freshwater clams",
       "sections": [
         {
           "heading": "What happened",
-          "text": "On 23 December, Auckland councillors formally censured Mayor Wayne Brown following his conduct towards journalist Anna Fifield at a public function earlier in the month. Brown acknowledged a serious breach of the council's code of conduct. Councillors requested that he pay for coaching to address his behaviour and agreed to begin a process concerning further complaints. Brown has apologised, plans to take leave until February, and has said he will remain in office."
+          "text": "Following confirmation of invasive gold clams in Lake Tarawera, Biosecurity New Zealand introduced tighter controls on moving recreational equipment between 14 Te Arawa lakes. Mana whenua placed a rāhui on motorised boat launches on Christmas Eve. Two boat ramps, at Tarawera and Ōkataina, were scheduled to close on Boxing Day as an additional precaution."
         },
         {
           "heading": "Perspectives from the sources",
-          "text": "1News concentrates on the council's unanimous decision and the disagreement among councillors about whether a stronger response was appropriate. RNZ's account, republished by The Spinoff, also gives space to Brown's stated intention to return to his elected duties and to Fifield's response to the council process. Associated Press places the decision in the wider context of the mayor's relationship with journalists and the proposed external investigation. Auckland Council's statement before the meeting supplies the institutional context: its chief executive distinguished the immediate council response from the handling of formal complaints. The sources describe the same decision, but illuminate different aspects of accountability, press scrutiny and procedural fairness."
+          "text": "Biosecurity New Zealand explains the statutory restrictions and the risk of transferring clams between waterways. Te Ao Māori News reports directly on the concerns of Te Arawa Lakes Trust, including the cultural significance of the lake and its preference for stronger restrictions. Bay of Plenty Regional Council explains the practical ramp closures, including the precautionary protection of Ōkataina, where clams have not been detected. The accounts show overlapping objectives but different approaches to protecting the lakes."
         },
         {
           "heading": "What next?",
-          "text": "The censure is a public judgement about conduct, not the removal of an elected mayor. The next questions are whether the proposed coaching produces a sustained change, how further complaints are investigated, and whether councillors and journalists can expect a more constructive working relationship. Brown's response should be judged against his subsequent conduct rather than his promises alone."
+          "text": "Surveillance and compliance over summer will help determine whether the measures contain the infestation. The restrictions and ramp closures are due for review in January. The absence of confirmed clams in another lake should not be mistaken for proof that it is free of the pest."
         }
       ],
       "links": [
         {
-          "publisher": "1News",
-          "title": "‘I'm a straight shooter’: Wayne Brown responds to censure over conduct",
-          "url": "https://www.1news.co.nz/2026/12/23/im-a-straight-shooter-wayne-brown-responds-to-censure-over-conduct/",
+          "publisher": "Biosecurity New Zealand",
+          "title": "New protections to prevent invasive freshwater clam spreading from Lake Tarawera",
+          "url": "https://www.mpi.govt.nz/news/media-releases/new-protections-to-prevent-invasive-freshwater-clam-spreading-from-lake-tarawera",
           "date": "2026-12-23"
         },
         {
-          "publisher": "RNZ (via The Spinoff)",
-          "title": "Auckland councillors vote to censure mayor Wayne Brown",
-          "url": "https://thespinoff.co.nz/politics/23-12-2026/auckland-councillors-vote-to-censure-mayor-wayne-brown",
-          "date": "2026-12-23"
+          "publisher": "Te Ao Māori News",
+          "title": "Rāhui on Lake Tarawera after gold clams found",
+          "url": "https://www.teaonews.co.nz/2026/12/24/rahui-to-be-placed-on-lake-tarawera-after-gold-clams-found/",
+          "date": "2026-12-24"
         },
         {
-          "publisher": "Associated Press",
-          "title": "New Zealand mayor is censured by Auckland Council for allegedly threatening a reporter",
-          "url": "https://apnews.com/article/849e53001f3b87a8a4adeab7c50e3b9b",
-          "date": "2026-12-23"
-        },
-        {
-          "publisher": "Auckland Council",
-          "title": "Extraordinary Governing Body meeting to be held",
-          "url": "https://ourauckland.aucklandcouncil.govt.nz/news/2026/12/extraordinary-governing-body-meeting-to-be-held/",
-          "date": "2026-12-22"
+          "publisher": "Bay of Plenty Regional Council",
+          "title": "Lake Tarawera and Lake Ōkataina boat ramps to close from Boxing Day",
+          "url": "https://www.boprc.govt.nz/your-council/news/news-and-media-releases/media-releases-2026/december-2026/lake-tarawera-and-lake-okataina-boat-ramps-to-close-from-boxing-day/",
+          "date": "2026-12-24"
         }
       ],
-      "published": "2026-12-25",
-      "image": {
-        "file": "images/nz.webp",
-        "alt": "A view across the harbour towards Auckland’s city centre and Sky Tower.",
-        "caption": "Auckland city centre and waterfront, October 2026 (illustrative file photograph; not the council meeting).",
-        "credit": "ThomasNiuNiu / Wikimedia Commons; cropped by MarketReview",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:AucklandCBD.jpg",
-        "original": "https://commons.wikimedia.org/wiki/File:AucklandCBD.jpg"
-      }
+      "published": "2026-12-28"
     },
     {
       "nz": false,
@@ -109,51 +93,42 @@
     {
       "nz": false,
       "category": "Europe · Peace and diplomacy",
-      "title": "Ukraine's Christmas truce raises the prospect of a longer pause",
+      "title": "European security organisation reaches provisional leadership agreement",
       "sections": [
         {
           "heading": "What happened",
-          "text": "A temporary holiday ceasefire between Russia and Ukraine is under way, but both sides have accused the other of violating it. Ukraine and several European partners are pressing for a continuous pause into January rather than a series of separate holiday truces. The agreement is a limited diplomatic development in a war whose fundamental political disagreements remain unresolved."
+          "text": "On 26 December the OSCE Permanent Council agreed to recommend a four-year succession of chairs: Norway, Azerbaijan, Austria and Armenia. The compromise resolves an immediate leadership impasse at council level, but still requires formal approval by the participating states."
         },
         {
           "heading": "Perspectives from the sources",
-          "text": "Associated Press emphasises the gap between the declared truce and the conflicting accounts of compliance, while also noting the human significance of recent prisoner exchanges. Reuters reports on the diplomatic mechanics, including Kyiv's description of a potential American monitoring role and Moscow's response to proposals for a longer ceasefire. Euronews, in a report by Mathilde Augustin, foregrounds the joint call by Ukraine and European allies for an uninterrupted ceasefire. Its account places the holiday arrangements within an effort to create space for further negotiations. These perspectives highlight three different tests of the initiative: relief for affected people, confidence in how commitments are monitored, and the political prospects for extending the agreement."
+          "text": "Reuters emphasises institutional continuity and the potential role of the organisation in a future Ukrainian peace process. Associated Press examines the consensus rules and the compromise that overcame Georgia’s objection. Al Jazeera situates the agreement in the wider crisis of European security cooperation. Together these accounts distinguish keeping a diplomatic institution operational from achieving agreement on the conflicts it addresses."
         },
         {
           "heading": "What next?",
-          "text": "The immediate evidence to watch is whether the pause is observed and whether all parties accept an extension. Claims about violations need corroboration, and a temporary reduction in fighting should not be confused with a settlement. Continued humanitarian cooperation and credible negotiations would provide grounds for cautious optimism, but a lasting peace remains uncertain."
+          "text": "The proposed succession remains subject to objections until 31 December. Even if confirmed, it does not establish a ceasefire or authorise a new monitoring mission. Its significance is that an existing forum for negotiation, election observation and human rights work can continue to function."
         }
       ],
       "links": [
         {
-          "publisher": "Associated Press",
-          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-          "url": "https://apnews.com/article/e3b92129ffc2db9cc4e56f2ef914c482",
-          "date": "2026-12-24"
-        },
-        {
           "publisher": "Reuters",
-          "title": "US to monitor Christmas ceasefire in Ukraine, Kyiv says",
-          "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/",
-          "date": "2026-12-24"
+          "title": "OSCE agrees four-year plan for future chairs, Switzerland says",
+          "url": "https://www.reuters.com/world/osce-agrees-four-year-plan-future-chairs-switzerland-says-2026-12-26/",
+          "date": "2026-12-26"
         },
         {
-          "publisher": "Euronews",
-          "title": "Ukraine and allies call on Russia to extend Christmas truce into January",
-          "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
-          "date": "2026-12-24"
+          "publisher": "Associated Press",
+          "title": "European security body breaks leadership stalemate that could hamper monitoring in Ukraine",
+          "url": "https://apnews.com/article/75d385b707df81de4d461bf59956687d",
+          "date": "2026-12-26"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "How Europe’s security organisation narrowly avoided a breakdown",
+          "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown",
+          "date": "2026-12-26"
         }
       ],
-      "published": "2026-12-25",
-      "image": {
-        "file": "images/europe.jpg",
-        "alt": "António Costa and Volodymyr Zelenskyy sitting together in a meeting room.",
-        "caption": "António Costa and Volodymyr Zelenskyy at the European Council on 16 December 2026 (file photograph; before the Christmas truce).",
-        "credit": "© European Union, 2026",
-        "license": "Council reuse terms",
-        "licenseUrl": "https://www.consilium.europa.eu/about-site/copyright/",
-        "source": "https://www.consilium.europa.eu/en/media-galleries/european-council/meetings/2026-12-16-european-council/"
-      }
+      "published": "2026-12-28"
     },
     {
       "nz": false,
