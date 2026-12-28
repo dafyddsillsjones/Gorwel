@@ -41,7 +41,16 @@
           "date": "2026-12-24"
         }
       ],
-      "published": "2026-12-28"
+      "published": "2026-12-28",
+      "image": {
+        "file": "images/2026-12-28-tarawera.jpg",
+        "alt": "A kayaker crossing Lake Tarawera beneath grey skies.",
+        "caption": "Lake Tarawera, 14 February 2017 (illustrative file photograph; resized).",
+        "credit": "Simeon W / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lake_Tarawera_(32772396292).jpg"
+      }
     },
     {
       "nz": false,
@@ -88,7 +97,16 @@
           "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
           "date": "2026-12-25"
         }
-      ]
+      ],
+      "image": {
+        "file": "images/2026-12-28-charles.jpg",
+        "alt": "Portrait of King Charles III in a blue suit.",
+        "caption": "King Charles III, 10 July 2023 (file photograph, not the 2026 Christmas broadcast; cropped and adjusted on Commons, resized).",
+        "credit": "White House / Wikimedia Commons; crop by TDKR Chicago 101, tonal adjustment by WikiPedant",
+        "license": "Public domain (US government work)",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:King_Charles_III_(July_2023).jpg#Licensing",
+        "source": "https://commons.wikimedia.org/wiki/File:King_Charles_III_(July_2023).jpg"
+      }
     },
     {
       "nz": false,
@@ -128,7 +146,16 @@
           "date": "2026-12-26"
         }
       ],
-      "published": "2026-12-28"
+      "published": "2026-12-28",
+      "image": {
+        "file": "images/2026-12-28-osce.jpg",
+        "alt": "Delegations seated in an OSCE Parliamentary Assembly conference hall.",
+        "caption": "OSCE Parliamentary Assembly Standing Committee, Vienna, 24 February 2023 (file photograph; not the December 2026 Permanent Council meeting; resized).",
+        "credit": "OSCE Parliamentary Assembly (oscepa) / Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:OSCE_-_Standing_Committee%2C_Vienna%2C_24_February_2023.jpg"
+      }
     },
     {
       "nz": false,
@@ -168,7 +195,16 @@
           "date": "2026-12-24"
         }
       ],
-      "published": "2026-12-25"
+      "published": "2026-12-25",
+      "image": {
+        "file": "images/2026-12-28-meta-glasses.jpg",
+        "alt": "Black Ray-Ban Meta smart glasses and their brown charging case.",
+        "caption": "First-generation Ray-Ban Meta smart glasses and charging case, 24 May 2026 (illustrative file photograph; resized).",
+        "credit": "CCadio / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg"
+      }
     },
     {
       "nz": false,
@@ -214,7 +250,16 @@
           "date": "2026-12-17"
         }
       ],
-      "published": "2026-12-25"
+      "published": "2026-12-25",
+      "image": {
+        "file": "images/2026-12-28-icc.jpg",
+        "alt": "Glass façade and greenery of the International Criminal Court building in The Hague.",
+        "caption": "International Criminal Court building, The Hague, 23 July 2024 (illustrative file photograph; resized).",
+        "credit": "Tony Webster / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:The_International_Criminal_Court_(ICC)_in_The_Hague.jpg"
+      }
     }
   ]
 }
