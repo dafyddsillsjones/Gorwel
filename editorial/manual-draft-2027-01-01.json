@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 3,
+  "mode": "manual-editorial-draft",
+  "status": "provisional-not-approved-for-publication",
+  "weekEnding": "2027-01-03",
+  "editionDate": "2027-01-01",
+  "selection": "Dafydd's manual choices 4, 7, 9, 20, 10",
+  "complete": false,
+  "stories": [
+    {
+      "id": "4",
+      "region": "nz",
+      "nz": true,
+      "category": "Politics",
+      "eventDate": "2026-12-30",
+      "title": "Coalition negotiations resume after Christmas",
+      "titleCy": "Trafodaethau'r glymblaid yn ailddechrau ar ôl y Nadolig",
+      "verificationStatus": "provisional",
+      "verificationNote": "Stuff reporting is available through the Democracy Project summary; electoral records confirm context only. Other reports derive from excluded or shared reporting. Three independent accounts of the new development have not been verified.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "headingCy": "Beth ddigwyddodd?",
+          "text": "New Zealand entered the new year without a coalition agreement following the November election. Negotiators have returned to work after the Christmas break, and National told Stuff that discussions continue. Public confirmation of meetings between all four party leaders remains absent.",
+          "textCy": "Mae Seland Newydd yn dechrau'r flwyddyn heb gytundeb clymblaid yn dilyn etholiad mis Tachwedd. Mae'r trafodwyr wedi dychwelyd i'r gwaith ar ôl y Nadolig, a dywedodd National wrth Stuff fod trafodaethau'n parhau. Nid oes cadarnhad cyhoeddus o gyfarfodydd rhwng pob un o'r pedwar arweinydd."
+        },
+        {
+          "heading": "Perspectives from the sources",
+          "headingCy": "Safbwyntiau'r ffynonellau",
+          "text": "The Democracy Project's briefing summarises Stuff's reporting on renewed contact and remaining disagreements. The Electoral Commission confirms that the election process formally concluded in December. These are distinct questions: the election result is settled, but the negotiations are not.",
+          "textCy": "Mae briff y Democracy Project yn crynhoi adroddiad Stuff am ailgydio mewn cysylltiadau a'r anghytundebau sy'n weddill. Mae'r Comisiwn Etholiadol yn cadarnhau bod y broses etholiadol wedi dod i ben yn ffurfiol ym mis Rhagfyr. Mae canlyniad yr etholiad yn hysbys, ond nid yw'r trafodaethau wedi'u cwblhau."
+        },
+        {
+          "heading": "What next?",
+          "headingCy": "Beth nesaf?",
+          "text": "The constructive development is the continuation of negotiation, not a completed agreement. The test is whether parties can establish a stable governing arrangement and explain their commitments publicly.",
+          "textCy": "Y datblygiad adeiladol yw parhad y trafodaethau, nid cytundeb terfynol. Y prawf fydd gallu'r pleidiau i sefydlu trefniant llywodraethu sefydlog ac esbonio eu hymrwymiadau'n gyhoeddus."
+        }
+      ],
+      "links": [
+        {
+          "publisher": "Stuff via Democracy Project",
+          "title": "News briefing: 31 December 2026",
+          "url": "https://www.democracyproject.org.nz/p/news-briefing-31-december-2026",
+          "date": "2026-12-30",
+          "role": "secondary summary of Stuff"
+        },
+        {
+          "publisher": "Electoral Commission",
+          "title": "2026 General Election writ returned",
+          "url": "https://elections.nz/media-and-news/2026/2026-general-election-writ-returned",
+          "date": "2026-12-07",
+          "role": "primary context, not independent confirmation of talks"
+        }
+      ],
+      "image": {
+        "credit": "Paasikivi / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Beehive_(New_Zealand_Parliament_Building).jpg",
+        "captionCy": "Y Beehive, Wellington, 23 Chwefror 2020 (llun archif).",
+        "captionEn": "The Beehive, Wellington, 23 February 2020 (file photograph).",
+        "illustrative": true,
+        "assetStatus": "license-verified; image not yet downloaded"
+      }
+    },
+    {
+      "id": "7",
+      "region": "uk",
+      "uk": true,
+      "category": "Cost of living",
+      "eventDate": "2027-01-01",
+      "title": "Energy bills rise as pressure mounts for lasting reform",
+      "titleCy": "Biliau ynni'n codi wrth i bwysau gynyddu am ddiwygio parhaol",
+      "verificationStatus": "verified",
+      "sections": [
+        {
+          "heading": "What happened",
+          "headingCy": "Beth ddigwyddodd?",
+          "text": "From 1 January, Ofgem's regulated energy price cap for a typical direct-debit household in Great Britain increases by 26%. The annualised benchmark is £2,166; actual bills depend on consumption and tariff.",
+          "textCy": "O 1 Ionawr, mae cap pris ynni Ofgem ar gyfer aelwyd nodweddiadol sy'n talu drwy ddebyd uniongyrchol ym Mhrydain Fawr yn codi 26%. Y ffigur blynyddol cyfatebol yw £2,166; mae'r bil gwirioneddol yn dibynnu ar ddefnydd a thariff."
+        },
+        {
+          "heading": "Perspectives from the sources",
+          "headingCy": "Safbwyntiau'r ffynonellau",
+          "text": "Ofgem sets out the regulatory change. The Guardian examines the limited effect of the government's £100 support payment on rising costs. ITV reports Cornwall Insight's forecast that April could bring only a small reduction, partly because of rising network costs.",
+          "textCy": "Mae Ofgem yn egluro'r newid rheoleiddiol. Mae'r Guardian yn ystyried effaith gyfyngedig cymorth £100 y llywodraeth yng ngoleuni'r cynnydd. Mae ITV yn adrodd am ragolwg Cornwall Insight y gallai prisiau ostwng ychydig yn unig ym mis Ebrill, yn rhannol oherwydd costau'r rhwydwaith."
+        },
+        {
+          "heading": "What next?",
+          "headingCy": "Beth nesaf?",
+          "text": "The existing support payment provides partial assistance, while ministers say market reform is needed. Its effectiveness should be judged against affordability and actual bills, rather than promises alone.",
+          "textCy": "Mae'r taliad cymorth presennol yn cynnig rhywfaint o help, tra bo gweinidogion yn dadlau bod angen diwygio'r farchnad. Dylid mesur effeithiolrwydd y camau yn erbyn fforddiadwyedd a biliau gwirioneddol, nid addewidion yn unig."
+        }
+      ],
+      "links": [
+        {
+          "publisher": "Ofgem",
+          "title": "Changes to energy price cap between 1 January and 31 March 2027",
+          "url": "https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-january-and-31-march-2027",
+          "date": "2026-11-25",
+          "role": "primary regulation"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Millions of households in Great Britain face rise in energy bills",
+          "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+          "date": "2026-12-31",
+          "role": "reporting"
+        },
+        {
+          "publisher": "ITV News",
+          "title": "Soaring energy price cap to fall by just 1% from April – latest forecast",
+          "url": "https://www.itv.com/news/2027-12-31/soaring-energy-price-cap-to-fall-by-just-1-from-april-latest-forecast",
+          "date": "2026-12-31",
+          "role": "reporting"
+        }
+      ],
+      "image": {
+        "credit": "Gwydion M. Williams / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Electric_meter_-Broomfield_Road,_Coventry,_England-16Jan2014.jpg",
+        "captionCy": "Mesurydd trydan yn Coventry, Lloegr, 2014 (llun archif).",
+        "captionEn": "Electricity meter in Coventry, England, 2014 (file photograph).",
+        "illustrative": true,
+        "assetStatus": "license-verified; image not yet downloaded"
+      }
+    },
+    {
+      "id": "9",
+      "region": "world",
+      "category": "Diplomacy",
+      "eventDate": "2026-12-29",
+      "title": "Diplomatic pressure grows after US strikes on Cuba",
+      "titleCy": "Pwysau diplomyddol yn cynyddu wedi ymosodiadau'r Unol Daleithiau ar Cuba",
+      "verificationStatus": "verified",
+      "sections": [
+        {
+          "heading": "What happened",
+          "headingCy": "Beth ddigwyddodd?",
+          "text": "An emergency UN Security Council meeting considered US military action against Cuba. Britain and France declined to endorse the action, while the US defended it and Cuba disputed Washington's justification.",
+          "textCy": "Bu Cyngor Diogelwch y Cenhedloedd Unedig yn ystyried gweithredu milwrol yr Unol Daleithiau yn erbyn Cuba mewn cyfarfod brys. Gwrthododd Prydain a Ffrainc gefnogi'r gweithredu, tra bu'r Unol Daleithiau'n ei amddiffyn a Chuba'n herio cyfiawnhad Washington."
+        },
+        {
+          "heading": "Perspectives from the sources",
+          "headingCy": "Safbwyntiau'r ffynonellau",
+          "text": "Reuters focuses on disagreements between allies. The British government says diplomacy, restraint and international law are priorities. Associated Press describes the disagreement between the American and Cuban representatives: the parties have sharply conflicting accounts.",
+          "textCy": "Mae Reuters yn canolbwyntio ar yr anghytundeb rhwng cynghreiriaid. Dywed llywodraeth Prydain mai diplomyddiaeth, atal gwaethygu'r sefyllfa a chyfraith ryngwladol yw'r blaenoriaethau. Mae Associated Press yn disgrifio'r anghydfod rhwng cynrychiolwyr America a Chuba, y mae eu dehongliadau'n dra gwahanol."
+        },
+        {
+          "heading": "What next?",
+          "headingCy": "Beth nesaf?",
+          "text": "Diplomatic engagement offers a route away from escalation, but no settlement has been reached. The meaningful test is whether diplomatic pressure prevents further hostilities and enables talks without coercion.",
+          "textCy": "Mae ymgysylltu diplomyddol yn cynnig ffordd o osgoi gwaethygu'r sefyllfa, ond ni ddaethpwyd i gytundeb. Y prawf fydd a all pwysau diplomyddol atal rhagor o ymladd a galluogi trafodaethau heb orfodaeth."
+        }
+      ],
+      "links": [
+        {
+          "publisher": "Reuters",
+          "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
+          "url": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/",
+          "date": "2026-12-29",
+          "role": "reporting"
+        },
+        {
+          "publisher": "UK Foreign Office",
+          "title": "UK Government position on US strikes on Cuba: 29 December",
+          "url": "https://www.gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december",
+          "date": "2026-12-29",
+          "role": "primary position"
+        },
+        {
+          "publisher": "Associated Press via ABC News",
+          "title": "US and Cuban diplomats spar at United Nations over airstrikes",
+          "url": "https://abcnews.com/International/wireStory/us-cuban-diplomats-spar-united-nations-airstrikes-139230720",
+          "date": "2026-12-29",
+          "role": "independent Associated Press reporting via ABC News; full text checked"
+        }
+      ],
+      "image": {
+        "credit": "Thomas Park / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:UN_Security_Council.jpg",
+        "captionCy": "Siambr y Cyngor Diogelwch, 18 Gorffennaf 2016 (llun archif).",
+        "captionEn": "Security Council chamber, 18 July 2016 (file photograph).",
+        "illustrative": true,
+        "assetStatus": "license-verified; image not yet downloaded"
+      }
+    },
+    {
+      "id": "20",
+      "region": "world",
+      "category": "Human rights",
+      "eventDate": "2026-12-30",
+      "title": "UN calls for stronger protection of people making dangerous sea journeys",
+      "titleCy": "Y Cenhedloedd Unedig yn galw am well amddiffyniad i bobl sy'n croesi'r môr",
+      "verificationStatus": "verified",
+      "sections": [
+        {
+          "heading": "What happened",
+          "headingCy": "Beth ddigwyddodd?",
+          "text": "UNHCR released figures indicating at least 4,400 people were reported dead or missing along six major maritime migration routes during 2026. The agency says the figure is a minimum estimate and deaths have risen on some routes despite fewer arrivals.",
+          "textCy": "Cyhoeddodd UNHCR ffigurau sy'n dangos bod o leiaf 4,400 o bobl wedi'u cofnodi'n farw neu ar goll ar hyd chwe phrif lwybr mudo morol yn 2026. Dywed yr asiantaeth mai amcangyfrif isaf yw'r ffigur, a bod marwolaethau wedi cynyddu ar rai llwybrau er bod llai yn cyrraedd."
+        },
+        {
+          "heading": "Perspectives from the sources",
+          "headingCy": "Safbwyntiau'r ffynonellau",
+          "text": "UNHCR calls for stronger protection and rescue arrangements. Reuters discusses the disparity between declining arrivals and rising deaths on some routes. AFP highlights how risks differ between migration routes. The reports draw on the same UN data, not three separate death counts.",
+          "textCy": "Mae UNHCR yn galw am well trefniadau amddiffyn ac achub. Mae Reuters yn trafod y gwahaniaeth rhwng gostyngiad yn nifer y rhai sy'n cyrraedd a chynnydd mewn marwolaethau ar rai llwybrau. Mae AFP yn amlygu sut mae'r risgiau'n amrywio rhwng llwybrau mudo. Mae'r adroddiadau'n defnyddio'r un data gan y Cenhedloedd Unedig, nid tri chyfrif annibynnol."
+        },
+        {
+          "heading": "What next?",
+          "headingCy": "Beth nesaf?",
+          "text": "The constructive response is a renewed call for coordinated rescue and safer options for people needing protection. Whether that call translates into additional rescue capacity or fewer deaths remains to be seen.",
+          "textCy": "Yr ymateb adeiladol yw galwad newydd am gydlynu gwaith achub a chynnig dewisiadau mwy diogel i bobl sydd angen amddiffyniad. Rhaid aros i weld a fydd hynny'n arwain at well gallu i achub pobl neu lai o farwolaethau."
+        }
+      ],
+      "links": [
+        {
+          "publisher": "UNHCR",
+          "title": "UNHCR urges action; even with declining maritime arrivals, deaths are rising in places",
+          "url": "https://www.unhcr.ca/news/unhcr-urges-action-even-with-declining-maritime-arrivals-deaths-are-rising-in-places/",
+          "date": "2026-12-30",
+          "role": "primary data"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Nearly 90 people a week died or went missing from dangerous sea crossings in 2026, UN refugee agency says",
+          "url": "https://www.reuters.com/world/africa/nearly-90-people-week-died-or-went-missing-dangerous-sea-crossings-in-2026-un-2026-12-30/",
+          "date": "2026-12-30",
+          "role": "reporting"
+        },
+        {
+          "publisher": "AFP via RTL Today",
+          "title": "At least 4,400 people dead or missing on sea migration routes in 2026: UN",
+          "url": "https://today-prod.rtl.lu/news/world/at-least-4-400-people-dead-or-missing-on-sea-migration-routes-in-2026-un-496095011",
+          "date": "2026-12-30",
+          "role": "reporting"
+        }
+      ],
+      "image": {
+        "credit": "Mstyslav Chernov/Unframe / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Refugees_crossing_the_Mediterranean_sea_on_a_boat,_heading_from_Turkish_coast_to_the_northeastern_Greek_island_of_Lesbos,_29_January_2016.jpg",
+        "captionCy": "Ffoaduriaid ar y ffordd i Lesbos, 29 Ionawr 2016 (llun archif).",
+        "captionEn": "Refugees travelling towards Lesbos, 29 January 2016 (file photograph).",
+        "illustrative": true,
+        "assetStatus": "license-verified; image not yet downloaded"
+      }
+    },
+    {
+      "id": "10",
+      "region": "world",
+      "category": "Humanitarian diplomacy",
+      "eventDate": "2026-12-31",
+      "title": "Hundreds more prisoners return home in Ukraine–Russia exchange",
+      "titleCy": "Cannoedd yn rhagor o garcharorion yn dychwelyd adref mewn cyfnewid rhwng Wcráin a Rwsia",
+      "verificationStatus": "verified",
+      "sections": [
+        {
+          "heading": "What happened",
+          "headingCy": "Beth ddigwyddodd?",
+          "text": "Russia and Ukraine exchanged 700 prisoners on 31 December, bringing the two-day total to 1,400 according to Reuters. The exchange was facilitated by the United States and the United Arab Emirates.",
+          "textCy": "Cyfnewidiodd Rwsia ac Wcráin 700 o garcharorion ar 31 Rhagfyr, gan ddod â chyfanswm y ddau ddiwrnod i 1,400 yn ôl Reuters. Cafodd y cyfnewid ei hwyluso gan yr Unol Daleithiau a'r Emiradau Arabaidd Unedig."
+        },
+        {
+          "heading": "Perspectives from the sources",
+          "headingCy": "Safbwyntiau'r ffynonellau",
+          "text": "Reuters describes the negotiations and the mutual allegations of ceasefire breaches. Associated Press reports the return of prisoners alongside the temporary New Year truce. Interfax-Ukraine reports the Ukrainian president's confirmation and planned medical and rehabilitation support for returnees.",
+          "textCy": "Mae Reuters yn disgrifio'r trafodaethau a'r cyhuddiadau gan y ddwy ochr o dorri'r cadoediad. Mae Associated Press yn adrodd am ddychweliad carcharorion ochr yn ochr â chadoediad dros dro'r Flwyddyn Newydd. Mae Interfax-Ukraine yn adrodd am gadarnhad arlywydd Wcráin a'r cymorth meddygol ac adsefydlu sydd ar y gweill i'r rhai sy'n dychwelyd."
+        },
+        {
+          "heading": "What next?",
+          "headingCy": "Beth nesaf?",
+          "text": "The releases represent tangible humanitarian progress, independent of the broader military situation. Further exchanges remain a possibility; they are not evidence that the war has ended or that a durable peace agreement has been reached.",
+          "textCy": "Mae rhyddhau'r carcharorion yn gynnydd dyngarol pendant, ar wahân i'r sefyllfa filwrol ehangach. Mae cyfnewidiadau pellach yn bosibl; nid ydynt yn dystiolaeth bod y rhyfel ar ben nac y daethpwyd i gytundeb heddwch parhaol."
+        }
+      ],
+      "links": [
+        {
+          "publisher": "Reuters",
+          "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+          "url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/",
+          "date": "2026-12-31",
+          "role": "reporting"
+        },
+        {
+          "publisher": "Associated Press",
+          "title": "Russia and Ukraine enter New Year's ceasefire and swap more prisoners",
+          "url": "https://apnews.com/article/russia-ukraine-war-ceasefire-prisoner-exchange-bd174b4676c52a669054ea42af13f14a",
+          "date": "2026-12-31",
+          "role": "reporting"
+        },
+        {
+          "publisher": "Interfax-Ukraine",
+          "title": "Ukraine frees 350 more troops in 4th POW swap – Zelenskyy",
+          "url": "https://en.interfax.com.ua/news/general/1260451-amp.html",
+          "date": "2026-12-31",
+          "role": "reporting"
+        }
+      ],
+      "image": {
+        "credit": "President of Ukraine / Wikimedia Commons (cropped by Ooligan)",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hugging_at_exchange_of_prisoners_of_war_event_in_Ukraine,_23_May_2025_(cropped).jpg",
+        "captionCy": "Ailuno ar ôl cyfnewid carcharorion yn Wcráin, 23 Mai 2025 (llun archif; wedi'i docio).",
+        "captionEn": "Reunion after a prisoner exchange in Ukraine, 23 May 2025 (cropped file photograph).",
+        "illustrative": true,
+        "assetStatus": "license-verified; image not yet downloaded"
+      }
+    }
+  ]
+}
