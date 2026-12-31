@@ -1,5 +1,7 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "weekEnding": "2027-01-03",
+  "coverage": [],
+  "reviewedEvents": [],
   "candidates": []
 }

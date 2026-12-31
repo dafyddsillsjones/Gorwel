@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "principle": "Importance first, constructive angle second. Do not search only for good news.",
+  "windowDays": 7,
+  "candidateTargets": {"nz": 2, "uk": 2, "world": 6},
+  "editionCounts": {"nz": 1, "uk": 1, "world": 3},
+  "minimumIndependentOrigins": 3,
+  "minimumBroadSearchesPerRegion": 2,
+  "excludedOrigins": ["rnz", "radio new zealand", "new zealand herald", "nz herald"],
+  "importanceScale": {"1":"local or limited", "2":"substantive public significance", "3":"major regional or international significance"},
+  "requirements": [
+    "Survey major events across politics, society, culture, environment, science and health before searching for constructive angles.",
+    "Record broad search query, accessible source URLs and results; record failures in diagnostics.",
+    "Review major events including rejected ones; record a reason and evidence for every decision.",
+    "For every eligible candidate give event date, importance score and rationale, actual constructive development and three independently originated verified accounts.",
+    "A constructive response can be diplomacy, accountability, humanitarian action, rights protection, a practical solution or documented progress. Never invent optimism.",
+    "Do not count syndication or shared reporting twice; do not treat a recent article about an old event as a fresh event.",
+    "A missing licensed photograph does not disqualify a story.",
+    "Do not publish or modify main."
+  ]
+}

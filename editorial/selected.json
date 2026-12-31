@@ -1,5 +1,20 @@
 {
   "weekEnding": "2027-01-03",
   "selected": [],
-  "complete": false
+  "complete": false,
+  "eligibleCounts": {
+    "nz": 0,
+    "uk": 0,
+    "world": 0
+  },
+  "blockers": [
+    "nz: insufficient recorded broad news research",
+    "uk: insufficient recorded broad news research",
+    "world: insufficient recorded broad news research",
+    "nz: 0/2 eligible candidates",
+    "uk: 0/2 eligible candidates",
+    "world: 0/6 eligible candidates"
+  ],
+  "rejected": [],
+  "rulesVersion": 2
 }
