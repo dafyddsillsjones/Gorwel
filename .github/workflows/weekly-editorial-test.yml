@@ -2,11 +2,15 @@ name: Weekly editorial test
 on:
   push:
     branches: [weekly-editorial-test]
-  workflow_dispatch:
+    paths: ['editorial/candidates.json', 'scripts/**', '.github/workflows/weekly-editorial-test.yml']
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: weekly-editorial-test
+  cancel-in-progress: true
 jobs:
   test:
+    if: github.ref == 'refs/heads/weekly-editorial-test'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -14,11 +18,18 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s scripts -p 'test_select_weekly.py'
-      - name: Select weekly candidates if available
+      - name: Select and return results
         run: |
           if python -c 'import json; assert json.load(open("editorial/candidates.json"))["weekEnding"]'; then
-            python scripts/select_weekly.py editorial/candidates.json /tmp/selected.json
-            cat /tmp/selected.json
+            python scripts/select_weekly.py editorial/candidates.json editorial/selected.json
+            cat editorial/selected.json
+            git config user.name "gorwel-test"
+            git config user.email "gorwel-test@users.noreply.github.com"
+            git add editorial/selected.json
+            if ! git diff --cached --quiet; then
+              git commit -m "Return weekly selection on test branch"
+              git push origin HEAD:refs/heads/weekly-editorial-test
+            fi
           else
             echo "No weekly candidate library populated yet"
           fi
