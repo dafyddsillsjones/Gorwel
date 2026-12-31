@@ -1,5 +1,163 @@
 {
   "schemaVersion": 1,
-  "weekEnding": null,
-  "candidates": []
+  "weekEnding": "2027-01-03",
+  "syntheticTest": true,
+  "candidates": [
+    {
+      "id": "TEST-0",
+      "region": "nz",
+      "eventDate": "2027-01-01",
+      "country": "TEST-0",
+      "category": "TEST-0",
+      "title": "SYNTHETIC TEST ONLY — not news",
+      "verified": true,
+      "sources": [
+        {
+          "origin": "synthetic-0",
+          "verified": true,
+          "url": "https://example.org/test/0"
+        },
+        {
+          "origin": "synthetic-1",
+          "verified": true,
+          "url": "https://example.org/test/1"
+        },
+        {
+          "origin": "synthetic-2",
+          "verified": true,
+          "url": "https://example.org/test/2"
+        }
+      ]
+    },
+    {
+      "id": "TEST-1",
+      "region": "uk",
+      "eventDate": "2027-01-01",
+      "country": "TEST-1",
+      "category": "TEST-1",
+      "title": "SYNTHETIC TEST ONLY — not news",
+      "verified": true,
+      "sources": [
+        {
+          "origin": "synthetic-0",
+          "verified": true,
+          "url": "https://example.org/test/0"
+        },
+        {
+          "origin": "synthetic-1",
+          "verified": true,
+          "url": "https://example.org/test/1"
+        },
+        {
+          "origin": "synthetic-2",
+          "verified": true,
+          "url": "https://example.org/test/2"
+        }
+      ]
+    },
+    {
+      "id": "TEST-2",
+      "region": "world",
+      "eventDate": "2027-01-01",
+      "country": "TEST-2",
+      "category": "TEST-2",
+      "title": "SYNTHETIC TEST ONLY — not news",
+      "verified": true,
+      "sources": [
+        {
+          "origin": "synthetic-0",
+          "verified": true,
+          "url": "https://example.org/test/0"
+        },
+        {
+          "origin": "synthetic-1",
+          "verified": true,
+          "url": "https://example.org/test/1"
+        },
+        {
+          "origin": "synthetic-2",
+          "verified": true,
+          "url": "https://example.org/test/2"
+        }
+      ]
+    },
+    {
+      "id": "TEST-3",
+      "region": "world",
+      "eventDate": "2027-01-01",
+      "country": "TEST-3",
+      "category": "TEST-3",
+      "title": "SYNTHETIC TEST ONLY — not news",
+      "verified": true,
+      "sources": [
+        {
+          "origin": "synthetic-0",
+          "verified": true,
+          "url": "https://example.org/test/0"
+        },
+        {
+          "origin": "synthetic-1",
+          "verified": true,
+          "url": "https://example.org/test/1"
+        },
+        {
+          "origin": "synthetic-2",
+          "verified": true,
+          "url": "https://example.org/test/2"
+        }
+      ]
+    },
+    {
+      "id": "TEST-4",
+      "region": "world",
+      "eventDate": "2027-01-01",
+      "country": "TEST-4",
+      "category": "TEST-4",
+      "title": "SYNTHETIC TEST ONLY — not news",
+      "verified": true,
+      "sources": [
+        {
+          "origin": "synthetic-0",
+          "verified": true,
+          "url": "https://example.org/test/0"
+        },
+        {
+          "origin": "synthetic-1",
+          "verified": true,
+          "url": "https://example.org/test/1"
+        },
+        {
+          "origin": "synthetic-2",
+          "verified": true,
+          "url": "https://example.org/test/2"
+        }
+      ]
+    },
+    {
+      "id": "TEST-5",
+      "region": "world",
+      "eventDate": "2027-01-01",
+      "country": "TEST-5",
+      "category": "TEST-5",
+      "title": "SYNTHETIC TEST ONLY — not news",
+      "verified": true,
+      "sources": [
+        {
+          "origin": "synthetic-0",
+          "verified": true,
+          "url": "https://example.org/test/0"
+        },
+        {
+          "origin": "synthetic-1",
+          "verified": true,
+          "url": "https://example.org/test/1"
+        },
+        {
+          "origin": "synthetic-2",
+          "verified": true,
+          "url": "https://example.org/test/2"
+        }
+      ]
+    }
+  ]
 }
