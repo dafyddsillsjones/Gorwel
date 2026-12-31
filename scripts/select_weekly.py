@@ -33,6 +33,24 @@ def select(data, rules=None):
                  and nonempty(x.get("findings"))}
         if len(broad) < rules["minimumBroadSearchesPerRegion"]:
             blockers.append(f"{region}: insufficient recorded broad news research")
+    longlist = {}
+    for x in data.get("longlist", []):
+        try:
+            age = (end - date.fromisoformat(x["eventDate"])).days
+        except (ValueError, TypeError, KeyError):
+            age = -1
+        if (nonempty(x.get("id")) and x.get("region") in regions
+            and nonempty(x.get("event")) and 0 <= age < rules["windowDays"]
+            and any(weburl(u) for u in x.get("urls", []))):
+            if x["id"] in longlist:
+                blockers.append(f"Duplicate longlist ID: {x['id']}")
+            longlist[x["id"]] = x
+        else:
+            blockers.append("Incomplete or out-of-window longlist event")
+    long_counts = Counter(x["region"] for x in longlist.values())
+    for region, target in rules["longlistTargets"].items():
+        if long_counts[region] < target:
+            blockers.append(f"{region}: {long_counts[region]}/{target} longlist events")
     reviews = {}
     for x in reviewed:
         if (nonempty(x.get("id")) and x.get("region") in regions
@@ -44,6 +62,12 @@ def select(data, rules=None):
             reviews[x["id"]] = x
         else:
             blockers.append("Incomplete event review")
+    for cid, x in longlist.items():
+        if cid not in reviews or reviews[cid]["region"] != x["region"]:
+            blockers.append(f"Missing matching review for longlist event: {cid}")
+    for cid, x in reviews.items():
+        if cid not in longlist:
+            blockers.append(f"Review outside longlist: {cid}")
     valid = []
     ids = Counter(c.get("id") for c in data.get("candidates", []))
     excluded = set(rules["excludedOrigins"])
@@ -61,6 +85,7 @@ def select(data, rules=None):
                    and weburl(s.get("url")) and nonempty(s.get("evidence"))}
         if not nonempty(cid) or ids[cid] != 1: reason = "Missing or duplicate ID"
         elif c.get("verified") is not True or c.get("region") not in regions: reason = "Not verified or invalid region"
+        elif cid not in longlist or longlist[cid]["region"] != c["region"] or longlist[cid]["eventDate"] != c.get("eventDate"): reason = "Missing matching longlist event"
         elif review.get("decision") != "candidate" or review.get("region") != c["region"]: reason = "Missing matching event review"
         elif not 0 <= age < rules["windowDays"]: reason = "Outside date window"
         elif len(origins) < rules["minimumIndependentOrigins"]: reason = "Insufficient independently originated evidence"
@@ -78,10 +103,16 @@ def select(data, rules=None):
     for region, target in targets.items():
         if counts[region] < target:
             blockers.append(f"{region}: {counts[region]}/{target} eligible candidates")
+    valid_ids = {c["id"] for _, c in valid}
+    for cid, x in reviews.items():
+        if x["decision"] == "candidate" and cid not in valid_ids:
+            blockers.append(f"Accepted review without eligible candidate: {cid}")
+    shortlist = [entry for region, target in targets.items()
+                 for entry in [v for v in valid if v[1]["region"] == region][:target]]
     selected = []
     for region in ("nz", "uk"):
-        selected += [c for _, c in valid if c["region"] == region][:quotas[region]]
-    world = [(s,c) for s,c in valid if c["region"] == "world"][:30]
+        selected += [c for _, c in shortlist if c["region"] == region][:quotas[region]]
+    world = [(s,c) for s,c in shortlist if c["region"] == "world"]
     n = min(quotas["world"], len(world))
     if n:
         best = max(combinations(world,n), key=lambda group: sum(s for s,c in group)
@@ -89,7 +120,8 @@ def select(data, rules=None):
         selected += [c for _,c in best]
     complete = not blockers and len(selected) == sum(quotas.values())
     return {"weekEnding": data["weekEnding"], "selected": selected, "complete": complete,
-            "eligibleCounts": {r: counts[r] for r in regions}, "blockers": blockers,
+            "eligibleCounts": {r: counts[r] for r in regions}, "longlistCounts": {r: long_counts[r] for r in regions},
+            "shortlist": [c for _, c in shortlist], "blockers": blockers,
             "rejected": rejected, "rulesVersion": rules["schemaVersion"]}
 
 if __name__ == "__main__":

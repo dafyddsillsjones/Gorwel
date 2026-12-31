@@ -2,7 +2,7 @@ name: Weekly editorial test
 on:
   push:
     branches: [weekly-editorial-test]
-    paths: ['editorial/candidates.json', 'scripts/**', '.github/workflows/weekly-editorial-test.yml']
+    paths: ['editorial/candidates.json', 'editorial/rules.json', 'scripts/**', '.github/workflows/weekly-editorial-test.yml']
 permissions:
   contents: write
 concurrency:
