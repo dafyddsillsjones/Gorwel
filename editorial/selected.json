@@ -7,14 +7,23 @@
     "uk": 0,
     "world": 0
   },
+  "longlistCounts": {
+    "nz": 0,
+    "uk": 0,
+    "world": 0
+  },
+  "shortlist": [],
   "blockers": [
     "nz: insufficient recorded broad news research",
     "uk: insufficient recorded broad news research",
     "world: insufficient recorded broad news research",
+    "nz: 0/4 longlist events",
+    "uk: 0/4 longlist events",
+    "world: 0/12 longlist events",
     "nz: 0/2 eligible candidates",
     "uk: 0/2 eligible candidates",
     "world: 0/6 eligible candidates"
   ],
   "rejected": [],
-  "rulesVersion": 2
+  "rulesVersion": 3
 }
