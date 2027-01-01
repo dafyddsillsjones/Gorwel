@@ -58,10 +58,16 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "source": "https://commons.wikimedia.org/wiki/File:Beehive_(New_Zealand_Parliament_Building).jpg",
-        "captionCy": "Y Beehive, Wellington, 23 Chwefror 2020 (llun archif).",
-        "captionEn": "The Beehive, Wellington, 23 February 2020 (file photograph).",
+        "captionCy": "Y Beehive, Wellington, 23 Chwefror 2020 (llun archif). Wedi'i ailfeintio.",
+        "captionEn": "The Beehive, Wellington, 23 February 2020 (file photograph). Resized.",
         "illustrative": true,
-        "assetStatus": "license-verified; image not yet downloaded"
+        "assetStatus": "uploaded-to-test-branch",
+        "file": "images/2027-01-01-manual-4.jpg",
+        "sha256": "1fd923526b0dcbca975caa2d68ae37b4bbc3fc6a81cec802d55786f447b5ca7a",
+        "bytes": 263492,
+        "alt": "The Beehive, Wellington, 23 February 2020 (file photograph).",
+        "caption": "The Beehive, Wellington, 23 February 2020 (file photograph). Resized.",
+        "modifications": "Resized thumbnail supplied by Wikimedia Commons; no further edits"
       }
     },
     {
@@ -121,10 +127,16 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
         "source": "https://commons.wikimedia.org/wiki/File:Electric_meter_-Broomfield_Road,_Coventry,_England-16Jan2014.jpg",
-        "captionCy": "Mesurydd trydan yn Coventry, Lloegr, 2014 (llun archif).",
-        "captionEn": "Electricity meter in Coventry, England, 2014 (file photograph).",
+        "captionCy": "Mesurydd trydan yn Coventry, Lloegr, 2014 (llun archif). Wedi'i ailfeintio.",
+        "captionEn": "Electricity meter in Coventry, England, 2014 (file photograph). Resized.",
         "illustrative": true,
-        "assetStatus": "license-verified; image not yet downloaded"
+        "assetStatus": "uploaded-to-test-branch",
+        "file": "images/2027-01-01-manual-7.jpg",
+        "sha256": "945c7e6f969fd54976d772f816af055a5a46543a92519159b63b541feaf42df3",
+        "bytes": 354929,
+        "alt": "Electricity meter in Coventry, England, 2014 (file photograph).",
+        "caption": "Electricity meter in Coventry, England, 2014 (file photograph). Resized.",
+        "modifications": "Resized thumbnail supplied by Wikimedia Commons; no further edits"
       }
     },
     {
@@ -183,10 +195,16 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "source": "https://commons.wikimedia.org/wiki/File:UN_Security_Council.jpg",
-        "captionCy": "Siambr y Cyngor Diogelwch, 18 Gorffennaf 2016 (llun archif).",
-        "captionEn": "Security Council chamber, 18 July 2016 (file photograph).",
+        "captionCy": "Siambr y Cyngor Diogelwch, 18 Gorffennaf 2016 (llun archif). Wedi'i ailfeintio.",
+        "captionEn": "Security Council chamber, 18 July 2016 (file photograph). Resized.",
         "illustrative": true,
-        "assetStatus": "license-verified; image not yet downloaded"
+        "assetStatus": "uploaded-to-test-branch",
+        "file": "images/2027-01-01-manual-9.jpg",
+        "sha256": "786248506b49aad9477dc8173084ac69ddafdf7d0e35d2c3f7048ea4f2e3c34d",
+        "bytes": 268819,
+        "alt": "Security Council chamber, 18 July 2016 (file photograph).",
+        "caption": "Security Council chamber, 18 July 2016 (file photograph). Resized.",
+        "modifications": "Resized thumbnail supplied by Wikimedia Commons; no further edits"
       }
     },
     {
@@ -245,10 +263,16 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "source": "https://commons.wikimedia.org/wiki/File:Refugees_crossing_the_Mediterranean_sea_on_a_boat,_heading_from_Turkish_coast_to_the_northeastern_Greek_island_of_Lesbos,_29_January_2016.jpg",
-        "captionCy": "Ffoaduriaid ar y ffordd i Lesbos, 29 Ionawr 2016 (llun archif).",
-        "captionEn": "Refugees travelling towards Lesbos, 29 January 2016 (file photograph).",
+        "captionCy": "Ffoaduriaid ar y ffordd i Lesbos, 29 Ionawr 2016 (llun archif). Wedi'i ailfeintio.",
+        "captionEn": "Refugees travelling towards Lesbos, 29 January 2016 (file photograph). Resized.",
         "illustrative": true,
-        "assetStatus": "license-verified; image not yet downloaded"
+        "assetStatus": "uploaded-to-test-branch",
+        "file": "images/2027-01-01-manual-20.jpg",
+        "sha256": "e18630fe308bc25e7da74e199d98028f00fb4b7dc1ab732742fddb19ac38043c",
+        "bytes": 184614,
+        "alt": "Refugees travelling towards Lesbos, 29 January 2016 (file photograph).",
+        "caption": "Refugees travelling towards Lesbos, 29 January 2016 (file photograph). Resized.",
+        "modifications": "Resized thumbnail supplied by Wikimedia Commons; no further edits"
       }
     },
     {
@@ -307,10 +331,16 @@
         "license": "CC0 1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "source": "https://commons.wikimedia.org/wiki/File:Hugging_at_exchange_of_prisoners_of_war_event_in_Ukraine,_23_May_2025_(cropped).jpg",
-        "captionCy": "Ailuno ar ôl cyfnewid carcharorion yn Wcráin, 23 Mai 2025 (llun archif; wedi'i docio).",
-        "captionEn": "Reunion after a prisoner exchange in Ukraine, 23 May 2025 (cropped file photograph).",
+        "captionCy": "Ailuno ar ôl cyfnewid carcharorion yn Wcráin, 23 Mai 2025 (llun archif; wedi'i docio). Wedi'i ailfeintio.",
+        "captionEn": "Reunion after a prisoner exchange in Ukraine, 23 May 2025 (cropped file photograph). Resized.",
         "illustrative": true,
-        "assetStatus": "license-verified; image not yet downloaded"
+        "assetStatus": "uploaded-to-test-branch",
+        "file": "images/2027-01-01-manual-10.jpg",
+        "sha256": "a1d5552872a1e265782b83f50a49faf2667cff50c4c1bf4dfdb38b110678a660",
+        "bytes": 320292,
+        "alt": "Reunion after a prisoner exchange in Ukraine, 23 May 2025 (cropped file photograph).",
+        "caption": "Reunion after a prisoner exchange in Ukraine, 23 May 2025 (cropped file photograph). Resized.",
+        "modifications": "Resized thumbnail supplied by Wikimedia Commons; no further edits"
       }
     }
   ]
