@@ -1,265 +1,371 @@
 {
   "schemaVersion": 3,
-  "mode": "automated",
-  "updated": "2026-12-28T00:48:20.612Z",
+  "mode": "seed",
+  "updated": "2027-01-01T00:00:00Z",
   "stories": [
     {
+      "id": "4",
+      "region": "nz",
       "nz": true,
-      "category": "Aotearoa · Environment",
-      "title": "Te Arawa lakes strengthen protections against invasive freshwater clams",
+      "category": "Politics",
+      "eventDate": "2026-12-30",
+      "title": "Coalition negotiations continue as New Zealand enters 2027 without a new government",
+      "titleCy": "Trafodaethau’r glymblaid yn parhau wrth i Seland Newydd ddechrau 2027 heb lywodraeth newydd",
+      "verificationStatus": "editorial-approval-with-qualification",
+      "verificationNote": "Stuff reporting accessed through Democracy Project's summary; Reuters and 1News report the pre-Christmas position, not independent confirmation of resumed meetings.",
       "sections": [
         {
           "heading": "What happened",
-          "text": "Following confirmation of invasive gold clams in Lake Tarawera, Biosecurity New Zealand introduced tighter controls on moving recreational equipment between 14 Te Arawa lakes. Mana whenua placed a rāhui on motorised boat launches on Christmas Eve. Two boat ramps, at Tarawera and Ōkataina, were scheduled to close on Boxing Day as an additional precaution."
+          "headingCy": "Beth ddigwyddodd?",
+          "text": "New Zealand enters 2027 without a new government following the November election. On Christmas Eve, Christopher Luxon announced that negotiations would continue after a short break. Stuff subsequently reported, according to the Democracy Project’s 31 December briefing, that discussions were continuing. The extent of leader-to-leader meetings is unclear.",
+          "textCy": "Mae Seland Newydd yn dechrau 2027 heb lywodraeth newydd yn dilyn etholiad mis Tachwedd. Ar Noswyl Nadolig, cyhoeddodd Christopher Luxon y byddai trafodaethau’n parhau ar ôl egwyl fer. Adroddodd Stuff wedyn, yn ôl briff y Democracy Project ar 31 Rhagfyr, fod y trafodaethau’n parhau. Nid yw maint y cysylltiadau rhwng arweinwyr yn glir."
         },
         {
           "heading": "Perspectives from the sources",
-          "text": "Biosecurity New Zealand explains the statutory restrictions and the risk of transferring clams between waterways. Te Ao Māori News reports directly on the concerns of Te Arawa Lakes Trust, including the cultural significance of the lake and its preference for stronger restrictions. Bay of Plenty Regional Council explains the practical ramp closures, including the precautionary protection of Ōkataina, where clams have not been detected. The accounts show overlapping objectives but different approaches to protecting the lakes."
+          "headingCy": "Safbwyntiau'r ffynonellau",
+          "text": "Reuters reported Luxon’s intention to resume talks and his emphasis on a durable agreement. 1News reported unresolved policy disagreements and a lack of formal portfolio discussions before Christmas. The Democracy Project summarises newer reporting by Stuff; we could not access that original article directly. The earlier reports provide context, not separate confirmation of the latest meetings.",
+          "textCy": "Adroddodd Reuters am fwriad Luxon i ailddechrau’r trafodaethau a’i bwyslais ar gytundeb parhaol. Adroddodd 1News am anghytundebau polisi a diffyg trafodaethau ffurfiol am bortffolios cyn y Nadolig. Mae’r Democracy Project yn crynhoi adroddiad mwy diweddar gan Stuff; ni allem ddarllen yr erthygl wreiddiol yn uniongyrchol. Cyd-destun yw’r adroddiadau cynharach, nid cadarnhad ar wahân o’r cyfarfodydd diweddaraf."
         },
         {
           "heading": "What next?",
-          "text": "Surveillance and compliance over summer will help determine whether the measures contain the infestation. The restrictions and ramp closures are due for review in January. The absence of confirmed clams in another lake should not be mistaken for proof that it is free of the pest."
+          "headingCy": "Beth nesaf?",
+          "text": "The constructive development is the continuation of negotiation, not a completed agreement. The test is whether parties can establish a stable governing arrangement and explain their commitments publicly.",
+          "textCy": "Y datblygiad adeiladol yw parhad y trafodaethau, nid cytundeb terfynol. Y prawf fydd gallu'r pleidiau i sefydlu trefniant llywodraethu sefydlog ac esbonio eu hymrwymiadau'n gyhoeddus."
         }
       ],
       "links": [
         {
-          "publisher": "Biosecurity New Zealand",
-          "title": "New protections to prevent invasive freshwater clam spreading from Lake Tarawera",
-          "url": "https://www.mpi.govt.nz/news/media-releases/new-protections-to-prevent-invasive-freshwater-clam-spreading-from-lake-tarawera",
-          "date": "2026-12-23"
+          "publisher": "Stuff via Democracy Project",
+          "title": "News briefing: 31 December 2026",
+          "url": "https://www.democracyproject.org.nz/p/news-briefing-31-december-2026",
+          "date": "2026-12-30",
+          "role": "Secondary summary; original Stuff article not directly accessible",
+          "original": "https://www.stuff.co.nz/politics/361075714/2026-ends-no-government-formed"
         },
         {
-          "publisher": "Te Ao Māori News",
-          "title": "Rāhui on Lake Tarawera after gold clams found",
-          "url": "https://www.teaonews.co.nz/2026/12/24/rahui-to-be-placed-on-lake-tarawera-after-gold-clams-found/",
-          "date": "2026-12-24"
+          "publisher": "Reuters via Investing.com",
+          "title": "New Zealand’s Christopher Luxon says coalition talks will resume after Christmas",
+          "url": "https://www.investing.com/news/world-news/new-zealands-christopherluxon-says-coalition-talks-will-resume-after-christmas-5103351",
+          "date": "2026-12-24",
+          "role": "Earlier context"
         },
         {
-          "publisher": "Bay of Plenty Regional Council",
-          "title": "Lake Tarawera and Lake Ōkataina boat ramps to close from Boxing Day",
-          "url": "https://www.boprc.govt.nz/your-council/news/news-and-media-releases/media-releases-2026/december-2026/lake-tarawera-and-lake-okataina-boat-ramps-to-close-from-boxing-day/",
-          "date": "2026-12-24"
+          "publisher": "1News",
+          "title": "No govt by Xmas: Luxon, Seymour say important, difficult issues remain",
+          "url": "https://www.1news.co.nz/2026/12/24/no-govt-by-xmas-luxon-seymour-say-important-difficult-issues-remain/",
+          "date": "2026-12-24",
+          "role": "Earlier context, independently reported policy issues"
         }
       ],
-      "published": "2026-12-28",
       "image": {
-        "file": "images/2026-12-28-tarawera.jpg",
-        "alt": "A kayaker crossing Lake Tarawera beneath grey skies.",
-        "caption": "Lake Tarawera, 14 February 2017 (illustrative file photograph; resized).",
-        "credit": "Simeon W / Wikimedia Commons",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Lake_Tarawera_(32772396292).jpg"
-      }
+        "credit": "Paasikivi / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Beehive_(New_Zealand_Parliament_Building).jpg",
+        "captionCy": "Y Beehive, Wellington, 23 Chwefror 2020 (llun archif). Wedi'i ailfeintio.",
+        "captionEn": "The Beehive, Wellington, 23 February 2020 (file photograph). Resized.",
+        "illustrative": true,
+        "assetStatus": "published",
+        "file": "images/2027-01-01-manual-4.jpg",
+        "sha256": "1fd923526b0dcbca975caa2d68ae37b4bbc3fc6a81cec802d55786f447b5ca7a",
+        "bytes": 263492,
+        "alt": "The Beehive, Wellington, 23 February 2020 (file photograph).",
+        "caption": "The Beehive, Wellington, 23 February 2020 (file photograph). Resized.",
+        "modifications": "Resized thumbnail supplied by Wikimedia Commons; no further edits"
+      },
+      "uk": false,
+      "published": "2027-01-01"
     },
     {
-      "nz": false,
+      "id": "7",
+      "region": "uk",
       "uk": true,
-      "category": "Technology and society",
-      "title": "Britain's Christmas broadcast raises questions about technology and human values",
-      "published": "2026-12-27",
+      "category": "Cost of living",
+      "eventDate": "2027-01-01",
+      "title": "Energy bills rise as pressure mounts for lasting reform",
+      "titleCy": "Biliau ynni'n codi wrth i bwysau gynyddu am ddiwygio parhaol",
+      "verificationStatus": "verified",
       "sections": [
         {
           "heading": "What happened",
-          "text": "In his Christmas Day broadcast, King Charles III reflected on the social consequences of rapidly developing technologies. He argued that technological progress should not displace the human capacity to care for others, and acknowledged both its benefits and dangers. Recorded at Highgrove in Gloucestershire, the address connected these concerns with religious traditions and the work of people supporting their communities."
+          "headingCy": "Beth ddigwyddodd?",
+          "text": "From 1 January, Ofgem's regulated energy price cap for a typical direct-debit household in Great Britain increases by 26%. The annualised benchmark is £2,166; actual bills depend on consumption and tariff.",
+          "textCy": "O 1 Ionawr, mae cap pris ynni Ofgem ar gyfer aelwyd nodweddiadol sy'n talu drwy ddebyd uniongyrchol ym Mhrydain Fawr yn codi 26%. Y ffigur blynyddol cyfatebol yw £2,166; mae'r bil gwirioneddol yn dibynnu ar ddefnydd a thariff."
         },
         {
           "heading": "Perspectives from the sources",
-          "text": "Reuters places the address alongside the king's involvement in discussions with technology companies about AI safety. The Guardian relates the message to Britain's wider debate about the opportunities and hazards of artificial intelligence, including its potential medical applications. ABC News Australia, reporting from a different national perspective, highlights the message's appeal to community responsibility and its use of the Highgrove setting. Associated Press, in its report carried by CBS News, makes a useful distinction: the speech discussed technology generally without explicitly naming AI. Taken together, the accounts show how a general moral argument has been interpreted in the context of a specific technological debate."
+          "headingCy": "Safbwyntiau'r ffynonellau",
+          "text": "Ofgem sets out the regulatory change. The Guardian examines the limited effect of the government's £100 support payment on rising costs. Cornwall Insight forecasts that April could bring only a small reduction, partly because of rising network costs.",
+          "textCy": "Mae Ofgem yn egluro'r newid rheoleiddiol. Mae'r Guardian yn ystyried effaith gyfyngedig cymorth £100 y llywodraeth yng ngoleuni'r cynnydd. Mae Cornwall Insight yn rhagweld y gallai prisiau ostwng ychydig yn unig ym mis Ebrill, yn rhannol oherwydd costau'r rhwydwaith."
         },
         {
           "heading": "What next?",
-          "text": "The broadcast offers an ethical position rather than a new regulatory policy. The practical questions are how governments and technology developers will turn broad commitments to human welfare into measurable safeguards, and how the communities affected by new systems will be involved in those decisions. The benefits and risks should be assessed through evidence rather than through either reassurance or alarm alone."
+          "headingCy": "Beth nesaf?",
+          "text": "The existing support payment provides partial assistance, while ministers say market reform is needed. Its effectiveness should be judged against affordability and actual bills, rather than promises alone.",
+          "textCy": "Mae'r taliad cymorth presennol yn cynnig rhywfaint o help, tra bo gweinidogion yn dadlau bod angen diwygio'r farchnad. Dylid mesur effeithiolrwydd y camau yn erbyn fforddiadwyedd a biliau gwirioneddol, nid addewidion yn unig."
         }
       ],
       "links": [
         {
-          "publisher": "Reuters",
-          "title": "King Charles warns AI must not eclipse humanity in Christmas message",
-          "url": "https://www.reuters.com/world/uk/britains-queen-camilla-miss-christmas-church-service-she-recovers-flu-2026-12-25/",
-          "date": "2026-12-25"
+          "publisher": "Ofgem",
+          "title": "Changes to energy price cap between 1 January and 31 March 2027",
+          "url": "https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-january-and-31-march-2027",
+          "date": "2026-11-25",
+          "role": "primary regulation"
         },
         {
           "publisher": "The Guardian",
-          "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-          "date": "2026-12-25"
+          "title": "Millions of households in Great Britain face rise in energy bills",
+          "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+          "date": "2026-12-31",
+          "role": "reporting"
         },
         {
-          "publisher": "ABC News Australia",
-          "title": "King Charles' Christmas Day message warns of 'great harm' posed by new technologies",
-          "url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784",
-          "date": "2026-12-26"
+          "publisher": "Cornwall Insight",
+          "title": "Energy bills forecast to fall by just 1% in April as grid costs offset wholesale drop",
+          "url": "https://www.cornwall-insight.com/press-releases/energy-bills-forecast-to-fall-by-just-1-in-april-as-grid-costs-offset-wholesale-drop/",
+          "date": "2026-12-31",
+          "role": "Original forecast"
         },
         {
-          "publisher": "Associated Press (via CBS News)",
-          "title": "King Charles, in Christmas speech, says technology must not eclipse humanity or compassion",
-          "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
-          "date": "2026-12-25"
+          "publisher": "Reuters via Euronext",
+          "title": "Britain's energy price cap to fall just 1% in April, Cornwall Insight says",
+          "url": "https://live.euronext.com/en/financial-news/britains-energy-price-cap-fall-just-1-april-cornwall-insight-says",
+          "date": "2026-12-31",
+          "role": "Reporting on forecast and government response"
         }
       ],
       "image": {
-        "file": "images/2026-12-28-charles.jpg",
-        "alt": "Portrait of King Charles III in a blue suit.",
-        "caption": "King Charles III, 10 July 2023 (file photograph, not the 2026 Christmas broadcast; cropped and adjusted on Commons, resized).",
-        "credit": "White House / Wikimedia Commons; crop by TDKR Chicago 101, tonal adjustment by WikiPedant",
-        "license": "Public domain (US government work)",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/File:King_Charles_III_(July_2023).jpg#Licensing",
-        "source": "https://commons.wikimedia.org/wiki/File:King_Charles_III_(July_2023).jpg"
-      }
-    },
-    {
-      "nz": false,
-      "category": "Europe · Peace and diplomacy",
-      "title": "European security organisation reaches provisional leadership agreement",
-      "sections": [
-        {
-          "heading": "What happened",
-          "text": "On 26 December the OSCE Permanent Council agreed to recommend a four-year succession of chairs: Norway, Azerbaijan, Austria and Armenia. The compromise resolves an immediate leadership impasse at council level, but still requires formal approval by the participating states."
-        },
-        {
-          "heading": "Perspectives from the sources",
-          "text": "Reuters emphasises institutional continuity and the potential role of the organisation in a future Ukrainian peace process. Associated Press examines the consensus rules and the compromise that overcame Georgia’s objection. Al Jazeera situates the agreement in the wider crisis of European security cooperation. Together these accounts distinguish keeping a diplomatic institution operational from achieving agreement on the conflicts it addresses."
-        },
-        {
-          "heading": "What next?",
-          "text": "The proposed succession remains subject to objections until 31 December. Even if confirmed, it does not establish a ceasefire or authorise a new monitoring mission. Its significance is that an existing forum for negotiation, election observation and human rights work can continue to function."
-        }
-      ],
-      "links": [
-        {
-          "publisher": "Reuters",
-          "title": "OSCE agrees four-year plan for future chairs, Switzerland says",
-          "url": "https://www.reuters.com/world/osce-agrees-four-year-plan-future-chairs-switzerland-says-2026-12-26/",
-          "date": "2026-12-26"
-        },
-        {
-          "publisher": "Associated Press",
-          "title": "European security body breaks leadership stalemate that could hamper monitoring in Ukraine",
-          "url": "https://apnews.com/article/75d385b707df81de4d461bf59956687d",
-          "date": "2026-12-26"
-        },
-        {
-          "publisher": "Al Jazeera",
-          "title": "How Europe’s security organisation narrowly avoided a breakdown",
-          "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown",
-          "date": "2026-12-26"
-        }
-      ],
-      "published": "2026-12-28",
-      "image": {
-        "file": "images/2026-12-28-osce.jpg",
-        "alt": "Delegations seated in an OSCE Parliamentary Assembly conference hall.",
-        "caption": "OSCE Parliamentary Assembly Standing Committee, Vienna, 24 February 2023 (file photograph; not the December 2026 Permanent Council meeting; resized).",
-        "credit": "OSCE Parliamentary Assembly (oscepa) / Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:OSCE_-_Standing_Committee%2C_Vienna%2C_24_February_2023.jpg"
-      }
-    },
-    {
-      "nz": false,
-      "category": "Europe · Technology and rights",
-      "title": "Dutch court puts bystanders' privacy at the centre of wearable technology",
-      "sections": [
-        {
-          "heading": "What happened",
-          "text": "On 24 December, an Amsterdam court ordered Meta to stop selling its camera-equipped glasses in the Netherlands. The interim decision also restricts the company's use of recordings involving people living in the country for AI training. Consumer and digital rights organisations brought the case, arguing that discreet recording threatens the privacy of people who have not chosen to use the devices. Meta disputes the court's judgement and intends to appeal."
-        },
-        {
-          "heading": "Perspectives from the sources",
-          "text": "Reuters situates the dispute within European privacy regulation and the wider international scrutiny of wearable cameras. It highlights the court's view that a manufacturer cannot place the entire responsibility for privacy on customers. Associated Press pays particular attention to the effect on bystanders: the possibility that ordinary-looking glasses could be recording may change how freely people behave around strangers. The Wall Street Journal emphasises the corporate response, reporting Meta's challenge to the court's understanding of the product's safeguards. Together, these accounts distinguish the responsibility of technology companies, the everyday social consequences of pervasive recording and the company's defence of its product."
-        },
-        {
-          "heading": "What next?",
-          "text": "The decision is limited to the Netherlands and is not the final outcome of an appeal. Its wider importance lies in the question of which safeguards are needed before wearable cameras become commonplace. Product design, regulatory guidance and future court decisions may clarify how the benefits of hands-free computing can coexist with the privacy of people nearby."
-        }
-      ],
-      "links": [
-        {
-          "publisher": "Reuters",
-          "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-          "date": "2026-12-24"
-        },
-        {
-          "publisher": "Associated Press",
-          "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
-          "url": "https://apnews.com/article/18dbbeb3bfd5f4401945d70ae9c43b5f",
-          "date": "2026-12-24"
-        },
-        {
-          "publisher": "The Wall Street Journal",
-          "title": "Meta to appeal Dutch ban on smartglasses sale",
-          "url": "https://www.wsj.com/tech/meta-to-appeal-dutch-ban-on-smartglasses-sale-d8ea6c95",
-          "date": "2026-12-24"
-        }
-      ],
-      "published": "2026-12-25",
-      "image": {
-        "file": "images/2026-12-28-meta-glasses.jpg",
-        "alt": "Black Ray-Ban Meta smart glasses and their brown charging case.",
-        "caption": "First-generation Ray-Ban Meta smart glasses and charging case, 24 May 2026 (illustrative file photograph; resized).",
-        "credit": "CCadio / Wikimedia Commons",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg"
-      }
-    },
-    {
-      "nz": false,
-      "category": "Latin America · Justice",
-      "title": "Venezuela investigation reaches a new stage at the International Criminal Court",
-      "sections": [
-        {
-          "heading": "What happened",
-          "text": "On 17 December, the International Criminal Court made public arrest warrants for two senior Venezuelan security officials, Alexander Enrique Granko Arteaga and Iván Rafael Hernández Dala. The warrants concern alleged crimes against humanity committed between 2017 and 2020. Originally issued confidentially in October 2025, they are the first warrants to be made public in this ICC investigation. The allegations have not been established by a criminal trial, and the suspects retain the presumption of innocence."
-        },
-        {
-          "heading": "Perspectives from the sources",
-          "text": "The ICC's official announcement explains the judicial decision to release redacted warrants and the expectation that greater transparency may encourage witnesses to cooperate. Associated Press places the development in the history of the court's investigation of alleged repression in Venezuela. Human Rights Watch welcomes the warrants while emphasising the importance of cooperation and accountability. Amnesty International approaches the decision principally through the experiences and rights of victims, arguing that international proceedings matter when domestic systems fail to provide justice. The court supplies the procedural facts, the news report supplies wider context, and the two advocacy organisations explain why the decision matters from a human rights perspective."
-        },
-        {
-          "heading": "What next?",
-          "text": "Public warrants do not guarantee arrests or convictions. Progress depends on cooperation with the court, protection for witnesses and fair legal proceedings. The investigation is significant because it offers a possible route to individual accountability, rather than treating allegations of systematic abuse solely as a matter of political negotiation."
-        }
-      ],
-      "links": [
-        {
-          "publisher": "International Criminal Court",
-          "title": "Situation in Venezuela I: ICC judges unseal arrest warrants",
-          "url": "https://www.icc-cpi.int/news/situation-venezuela-i-icc-judges-unseal-arrest-warrants-against-alexander-enrique-granko",
-          "date": "2026-12-17"
-        },
-        {
-          "publisher": "Associated Press",
-          "title": "ICC unseals arrest warrants for 2 Venezuelan officials in crimes against humanity probe",
-          "url": "https://apnews.com/article/1dea8c8d98ff689f354f8aa738a90ef7",
-          "date": "2026-12-17"
-        },
-        {
-          "publisher": "Human Rights Watch",
-          "title": "ICC Unseals Venezuela Arrest Warrants",
-          "url": "https://www.hrw.org/news/2026/12/18/icc-unseals-venezuela-arrest-warrants",
-          "date": "2026-12-18"
-        },
-        {
-          "publisher": "Amnesty International",
-          "title": "Venezuela: ICC arrest warrants bring victims one step closer to justice",
-          "url": "https://www.amnesty.org/en/latest/news/2026/12/venezuela-icc-arrest-warrants-bring-victims-one-step-closer-to-justice/",
-          "date": "2026-12-17"
-        }
-      ],
-      "published": "2026-12-25",
-      "image": {
-        "file": "images/2026-12-28-icc.jpg",
-        "alt": "Glass façade and greenery of the International Criminal Court building in The Hague.",
-        "caption": "International Criminal Court building, The Hague, 23 July 2024 (illustrative file photograph; resized).",
-        "credit": "Tony Webster / Wikimedia Commons",
+        "credit": "Gwydion M. Williams / Wikimedia Commons",
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:The_International_Criminal_Court_(ICC)_in_The_Hague.jpg"
-      }
+        "source": "https://commons.wikimedia.org/wiki/File:Electric_meter_-Broomfield_Road,_Coventry,_England-16Jan2014.jpg",
+        "captionCy": "Mesurydd trydan yn Coventry, Lloegr, 2014 (llun archif). Wedi'i ailfeintio.",
+        "captionEn": "Electricity meter in Coventry, England, 2014 (file photograph). Resized.",
+        "illustrative": true,
+        "assetStatus": "published",
+        "file": "images/2027-01-01-manual-7.jpg",
+        "sha256": "945c7e6f969fd54976d772f816af055a5a46543a92519159b63b541feaf42df3",
+        "bytes": 354929,
+        "alt": "Electricity meter in Coventry, England, 2014 (file photograph).",
+        "caption": "Electricity meter in Coventry, England, 2014 (file photograph). Resized.",
+        "modifications": "Resized thumbnail supplied by Wikimedia Commons; no further edits"
+      },
+      "nz": false,
+      "published": "2027-01-01"
+    },
+    {
+      "id": "9",
+      "region": "world",
+      "category": "Diplomacy",
+      "eventDate": "2026-12-29",
+      "title": "Diplomatic pressure grows after US strikes on Cuba",
+      "titleCy": "Pwysau diplomyddol yn cynyddu wedi ymosodiadau'r Unol Daleithiau ar Cuba",
+      "verificationStatus": "verified",
+      "sections": [
+        {
+          "heading": "What happened",
+          "headingCy": "Beth ddigwyddodd?",
+          "text": "An emergency UN Security Council meeting considered US military action against Cuba. Britain and France declined to endorse the action, while the US defended it and Cuba disputed Washington's justification.",
+          "textCy": "Bu Cyngor Diogelwch y Cenhedloedd Unedig yn ystyried gweithredu milwrol yr Unol Daleithiau yn erbyn Cuba mewn cyfarfod brys. Gwrthododd Prydain a Ffrainc gefnogi'r gweithredu, tra bu'r Unol Daleithiau'n ei amddiffyn a Chuba'n herio cyfiawnhad Washington."
+        },
+        {
+          "heading": "Perspectives from the sources",
+          "headingCy": "Safbwyntiau'r ffynonellau",
+          "text": "Reuters focuses on disagreements between allies. The British government says diplomacy, restraint and international law are priorities. Associated Press describes the disagreement between the American and Cuban representatives: the parties have sharply conflicting accounts.",
+          "textCy": "Mae Reuters yn canolbwyntio ar yr anghytundeb rhwng cynghreiriaid. Dywed llywodraeth Prydain mai diplomyddiaeth, atal gwaethygu'r sefyllfa a chyfraith ryngwladol yw'r blaenoriaethau. Mae Associated Press yn disgrifio'r anghydfod rhwng cynrychiolwyr America a Chuba, y mae eu dehongliadau'n dra gwahanol."
+        },
+        {
+          "heading": "What next?",
+          "headingCy": "Beth nesaf?",
+          "text": "Diplomatic engagement offers a route away from escalation, but no settlement has been reached. The meaningful test is whether diplomatic pressure prevents further hostilities and enables talks without coercion.",
+          "textCy": "Mae ymgysylltu diplomyddol yn cynnig ffordd o osgoi gwaethygu'r sefyllfa, ond ni ddaethpwyd i gytundeb. Y prawf fydd a all pwysau diplomyddol atal rhagor o ymladd a galluogi trafodaethau heb orfodaeth."
+        }
+      ],
+      "links": [
+        {
+          "publisher": "Reuters via MarketScreener",
+          "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
+          "url": "https://www.marketscreener.com/news/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-at-un-ce7959d8dd8af12c",
+          "date": "2026-12-29",
+          "role": "reporting"
+        },
+        {
+          "publisher": "UK Foreign Office",
+          "title": "UK Government position on US strikes on Cuba: 29 December",
+          "url": "https://www.gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december",
+          "date": "2026-12-29",
+          "role": "primary position"
+        },
+        {
+          "publisher": "Associated Press via ABC News",
+          "title": "US and Cuban diplomats spar at United Nations over airstrikes",
+          "url": "https://abcnews.com/International/wireStory/us-cuban-diplomats-spar-united-nations-airstrikes-139230720",
+          "date": "2026-12-29",
+          "role": "independent Associated Press reporting via ABC News; full text checked"
+        }
+      ],
+      "image": {
+        "credit": "Thomas Park / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:UN_Security_Council.jpg",
+        "captionCy": "Siambr y Cyngor Diogelwch, 18 Gorffennaf 2016 (llun archif). Wedi'i ailfeintio.",
+        "captionEn": "Security Council chamber, 18 July 2016 (file photograph). Resized.",
+        "illustrative": true,
+        "assetStatus": "published",
+        "file": "images/2027-01-01-manual-9.jpg",
+        "sha256": "786248506b49aad9477dc8173084ac69ddafdf7d0e35d2c3f7048ea4f2e3c34d",
+        "bytes": 268819,
+        "alt": "Security Council chamber, 18 July 2016 (file photograph).",
+        "caption": "Security Council chamber, 18 July 2016 (file photograph). Resized.",
+        "modifications": "Resized thumbnail supplied by Wikimedia Commons; no further edits"
+      },
+      "nz": false,
+      "uk": false,
+      "published": "2027-01-01"
+    },
+    {
+      "id": "20",
+      "region": "world",
+      "category": "Human rights",
+      "eventDate": "2026-12-30",
+      "title": "UN calls for stronger protection of people making dangerous sea journeys",
+      "titleCy": "Y Cenhedloedd Unedig yn galw am well amddiffyniad i bobl sy'n croesi'r môr",
+      "verificationStatus": "verified",
+      "sections": [
+        {
+          "heading": "What happened",
+          "headingCy": "Beth ddigwyddodd?",
+          "text": "UNHCR released figures indicating at least 4,400 people were reported dead or missing along six major maritime migration routes during 2026. The agency says the figure is a minimum estimate and deaths have risen on some routes despite fewer arrivals.",
+          "textCy": "Cyhoeddodd UNHCR ffigurau sy'n dangos bod o leiaf 4,400 o bobl wedi'u cofnodi'n farw neu ar goll ar hyd chwe phrif lwybr mudo morol yn 2026. Dywed yr asiantaeth mai amcangyfrif isaf yw'r ffigur, a bod marwolaethau wedi cynyddu ar rai llwybrau er bod llai yn cyrraedd."
+        },
+        {
+          "heading": "Perspectives from the sources",
+          "headingCy": "Safbwyntiau'r ffynonellau",
+          "text": "UNHCR calls for stronger protection and rescue arrangements. Reuters discusses the disparity between declining arrivals and rising deaths on some routes. AFP highlights how risks differ between migration routes. The reports draw on the same UN data, not three separate death counts. The three accounts draw on UNHCR’s published estimates; these are not three independent counts.",
+          "textCy": "Mae UNHCR yn galw am well trefniadau amddiffyn ac achub. Mae Reuters yn trafod y gwahaniaeth rhwng gostyngiad yn nifer y rhai sy'n cyrraedd a chynnydd mewn marwolaethau ar rai llwybrau. Mae AFP yn amlygu sut mae'r risgiau'n amrywio rhwng llwybrau mudo. Mae'r adroddiadau'n defnyddio'r un data gan y Cenhedloedd Unedig, nid tri chyfrif annibynnol. Mae’r tri adroddiad yn defnyddio amcangyfrifon cyhoeddedig UNHCR; nid tri chyfrifiad annibynnol mohonynt."
+        },
+        {
+          "heading": "What next?",
+          "headingCy": "Beth nesaf?",
+          "text": "The constructive response is a renewed call for coordinated rescue and safer options for people needing protection. Whether that call translates into additional rescue capacity or fewer deaths remains to be seen.",
+          "textCy": "Yr ymateb adeiladol yw galwad newydd am gydlynu gwaith achub a chynnig dewisiadau mwy diogel i bobl sydd angen amddiffyniad. Rhaid aros i weld a fydd hynny'n arwain at well gallu i achub pobl neu lai o farwolaethau."
+        }
+      ],
+      "links": [
+        {
+          "publisher": "UNHCR",
+          "title": "UNHCR urges action; even with declining maritime arrivals, deaths are rising in places",
+          "url": "https://www.unhcr.ca/news/unhcr-urges-action-even-with-declining-maritime-arrivals-deaths-are-rising-in-places/",
+          "date": "2026-12-30",
+          "role": "primary data"
+        },
+        {
+          "publisher": "Reuters via Arab News",
+          "title": "Nearly 90 people a week died or went missing from dangerous sea crossings in 2026, UN refugee agency says",
+          "url": "https://www.arabnews.com/world/nearly-90-people-a-week-died-or-went-missing-from-dangerous-sea-crossings-in-2026-un-refugee-agency-says-3018342",
+          "date": "2026-12-31",
+          "role": "reporting"
+        },
+        {
+          "publisher": "AFP via RTL Today",
+          "title": "At least 4,400 people dead or missing on sea migration routes in 2026: UN",
+          "url": "https://today-prod.rtl.lu/news/world/at-least-4-400-people-dead-or-missing-on-sea-migration-routes-in-2026-un-496095011",
+          "date": "2026-12-30",
+          "role": "reporting"
+        }
+      ],
+      "image": {
+        "credit": "Mstyslav Chernov/Unframe / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Refugees_crossing_the_Mediterranean_sea_on_a_boat,_heading_from_Turkish_coast_to_the_northeastern_Greek_island_of_Lesbos,_29_January_2016.jpg",
+        "captionCy": "Ffoaduriaid ar y ffordd i Lesbos, 29 Ionawr 2016 (llun archif). Wedi'i ailfeintio.",
+        "captionEn": "Refugees travelling towards Lesbos, 29 January 2016 (file photograph). Resized.",
+        "illustrative": true,
+        "assetStatus": "published",
+        "file": "images/2027-01-01-manual-20.jpg",
+        "sha256": "e18630fe308bc25e7da74e199d98028f00fb4b7dc1ab732742fddb19ac38043c",
+        "bytes": 184614,
+        "alt": "Refugees travelling towards Lesbos, 29 January 2016 (file photograph).",
+        "caption": "Refugees travelling towards Lesbos, 29 January 2016 (file photograph). Resized.",
+        "modifications": "Resized thumbnail supplied by Wikimedia Commons; no further edits"
+      },
+      "nz": false,
+      "uk": false,
+      "published": "2027-01-01"
+    },
+    {
+      "id": "10",
+      "region": "world",
+      "category": "Humanitarian diplomacy",
+      "eventDate": "2026-12-31",
+      "title": "Hundreds more prisoners return home in Ukraine–Russia exchange",
+      "titleCy": "Cannoedd yn rhagor o garcharorion yn dychwelyd adref mewn cyfnewid rhwng Wcráin a Rwsia",
+      "verificationStatus": "verified",
+      "sections": [
+        {
+          "heading": "What happened",
+          "headingCy": "Beth ddigwyddodd?",
+          "text": "Russia and Ukraine exchanged 700 prisoners on 31 December, bringing the two-day total to 1,400 according to Reuters. The exchange was facilitated by the United States and the United Arab Emirates.",
+          "textCy": "Cyfnewidiodd Rwsia ac Wcráin 700 o garcharorion ar 31 Rhagfyr, gan ddod â chyfanswm y ddau ddiwrnod i 1,400 yn ôl Reuters. Cafodd y cyfnewid ei hwyluso gan yr Unol Daleithiau a'r Emiradau Arabaidd Unedig."
+        },
+        {
+          "heading": "Perspectives from the sources",
+          "headingCy": "Safbwyntiau'r ffynonellau",
+          "text": "Reuters describes the negotiations and the mutual allegations of ceasefire breaches. Associated Press reports the return of prisoners alongside the temporary New Year truce. Interfax-Ukraine reports the Ukrainian president's confirmation and planned medical and rehabilitation support for returnees.",
+          "textCy": "Mae Reuters yn disgrifio'r trafodaethau a'r cyhuddiadau gan y ddwy ochr o dorri'r cadoediad. Mae Associated Press yn adrodd am ddychweliad carcharorion ochr yn ochr â chadoediad dros dro'r Flwyddyn Newydd. Mae Interfax-Ukraine yn adrodd am gadarnhad arlywydd Wcráin a'r cymorth meddygol ac adsefydlu sydd ar y gweill i'r rhai sy'n dychwelyd."
+        },
+        {
+          "heading": "What next?",
+          "headingCy": "Beth nesaf?",
+          "text": "The releases represent tangible humanitarian progress, independent of the broader military situation. Further exchanges remain a possibility; they are not evidence that the war has ended or that a durable peace agreement has been reached.",
+          "textCy": "Mae rhyddhau'r carcharorion yn gynnydd dyngarol pendant, ar wahân i'r sefyllfa filwrol ehangach. Mae cyfnewidiadau pellach yn bosibl; nid ydynt yn dystiolaeth bod y rhyfel ar ben nac y daethpwyd i gytundeb heddwch parhaol."
+        }
+      ],
+      "links": [
+        {
+          "publisher": "Reuters via Investing.com",
+          "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+          "url": "https://www.investing.com/news/world-news/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged-5108815",
+          "date": "2026-12-31",
+          "role": "reporting"
+        },
+        {
+          "publisher": "Associated Press via ITV",
+          "title": "Russia and Ukraine enter 2-day New Year's ceasefire and swap hundreds more prisoners",
+          "url": "https://www.itv.com/news/2026-12-31/russia-and-ukraine-enter-new-years-ceasefire-and-swap-more-prisoners",
+          "date": "2026-12-31",
+          "role": "reporting"
+        },
+        {
+          "publisher": "Interfax-Ukraine",
+          "title": "Ukraine frees 350 more troops in 4th POW swap – Zelenskyy",
+          "url": "https://en.interfax.com.ua/news/general/1260451.html",
+          "date": "2026-12-31",
+          "role": "reporting"
+        }
+      ],
+      "image": {
+        "credit": "President of Ukraine / Wikimedia Commons (cropped by Ooligan)",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hugging_at_exchange_of_prisoners_of_war_event_in_Ukraine,_23_May_2025_(cropped).jpg",
+        "captionCy": "Ailuno ar ôl cyfnewid carcharorion yn Wcráin, 23 Mai 2025 (llun archif; wedi'i docio). Wedi'i ailfeintio.",
+        "captionEn": "Reunion after a prisoner exchange in Ukraine, 23 May 2025 (cropped file photograph). Resized.",
+        "illustrative": true,
+        "assetStatus": "published",
+        "file": "images/2027-01-01-manual-10.jpg",
+        "sha256": "a1d5552872a1e265782b83f50a49faf2667cff50c4c1bf4dfdb38b110678a660",
+        "bytes": 320292,
+        "alt": "Reunion after a prisoner exchange in Ukraine, 23 May 2025 (cropped file photograph).",
+        "caption": "Reunion after a prisoner exchange in Ukraine, 23 May 2025 (cropped file photograph). Resized.",
+        "modifications": "Resized thumbnail supplied by Wikimedia Commons; no further edits"
+      },
+      "nz": false,
+      "uk": false,
+      "published": "2027-01-01"
     }
   ]
 }
